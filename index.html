@@ -3,1110 +3,523 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="assets/isomorphic-icon.png">
-    <title>Isomorphic | Enterprise AI Chatbot Platform &amp; Custom Solutions</title>
-    <meta name="description" content="Build, deploy, and scale custom AI chatbots trained on your proprietary data. Turn documents, websites, and manuals into intelligent 24/7 conversational agents across any industry.">
-    
-    <!-- SEO & Indexing Meta Tags -->
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <title>Isomorphic | AI Products &amp; Custom Software Engineering</title>
+    <meta name="description" content="Isomorphic builds flagship AI products (IsoChat and IsoPortal) alongside custom web applications, mobile apps, websites, and private AI systems.">
     <link rel="canonical" href="https://isomorphic.in/">
-    <meta name="keywords" content="AI Chatbot, Conversational AI, Enterprise AI, Custom Chatbot Platform, Retrieval Augmented Generation, RAG, Isomorphic AI, Customer Support Automation">
-    <meta name="author" content="Isomorphic">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" href="assets/isomorphic-icon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
-    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://isomorphic.in/">
-    <meta property="og:title" content="Isomorphic | Enterprise AI Chatbot Platform &amp; Custom Solutions">
-    <meta property="og:description" content="Build, deploy, and scale custom AI chatbots trained on your proprietary data. Turn documents, websites, and manuals into intelligent 24/7 conversational agents across any industry.">
-    <meta property="og:image" content="https://isomorphic.in/assets/portal-screenshot.png">
     <meta property="og:site_name" content="Isomorphic">
-
-    <!-- Twitter Cards -->
+    <meta property="og:title" content="Isomorphic | AI Products &amp; Custom Software Engineering">
+    <meta property="og:description" content="Flagship AI products IsoChat and IsoPortal, plus custom web apps, mobile apps, and bespoke websites engineered for production.">
+    <meta property="og:image" content="assets/portal-screenshot.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Isomorphic | Enterprise AI Chatbot Platform &amp; Custom Solutions">
-    <meta name="twitter:description" content="Build, deploy, and scale custom AI chatbots trained on your proprietary data. Turn documents, websites, and manuals into intelligent 24/7 conversational agents.">
-    <meta name="twitter:image" content="https://isomorphic.in/assets/portal-screenshot.png">
+    <meta name="twitter:site" content="@isomorphic_in">
 
-    <!-- Schema.org Structured Data (JSON-LD) for Google Rich Snippets -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://isomorphic.in/#organization",
-          "name": "Isomorphic",
-          "url": "https://isomorphic.in",
-          "logo": "https://isomorphic.in/assets/isomorphic-icon.png",
-          "email": "help@isomorphic.in",
-          "description": "Enterprise Conversational AI Platform and Custom Solutions"
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://isomorphic.in/#website",
-          "url": "https://isomorphic.in",
-          "name": "Isomorphic",
-          "publisher": {
-            "@id": "https://isomorphic.in/#organization"
-          }
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://isomorphic.in/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How does Isomorphic eliminate AI hallucinations?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "We use deterministic Retrieval-Augmented Generation (RAG). The chatbot is locked to retrieve facts only from your indexed documentation and verified URLs, attaching exact source citations to every statement."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How fast can our custom chatbot be deployed?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Most client instances are configured, tested, and live within 48 to 72 hours. Simply provide your website link or documents, and our engineering team handles the rest."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can we customize the chatbot branding, colors, and voice?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Primary colors, logos, starter quick-reply chips, speech-to-text dictation, text-to-speech audio, and session-end survey forms are fully customizable via your portal."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can the chatbot be tailored to our specific industry?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. We deploy specialized assistants for universities, e-commerce stores, SaaS companies, healthcare clinics, and B2B enterprises—each calibrated with custom terminology and routing rules."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How is our proprietary data secured and kept private?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Each organization receives dedicated vector isolation. Your data is encrypted at rest and in transit, never shared across tenants, and never used to train any third-party foundation model."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can the chatbot integrate with our existing CRM and helpdesk?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. We support webhooks and native connectors to push leads, conversation transcripts, and CSAT survey responses directly into HubSpot, Salesforce, Zendesk, Slack, or your custom database."
-              }
-            }
-          ]
-        }
-      ]
+      "@type": "Organization",
+      "name": "Isomorphic",
+      "url": "https://isomorphic.in",
+      "logo": "https://isomorphic.in/assets/isomorphic-icon.png",
+      "email": "help@isomorphic.in",
+      "description": "AI products and custom software engineering company building IsoChat, IsoPortal, and bespoke web and mobile software."
     }
     </script>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=7.0">
 
-    <script>
-    // Immediate global declaration for fail-safe tab switching
-    window.switchShowcaseTab = function(targetTabId) {
-        if (!targetTabId) return;
-        var buttons = document.querySelectorAll('.showcase-tab-btn');
-        var panels = document.querySelectorAll('.showcase-tab-panel');
-
-        for (var i = 0; i < buttons.length; i++) {
-            var btn = buttons[i];
-            var isMatch = btn.getAttribute('data-tab') === targetTabId;
-            if (isMatch) {
-                btn.classList.add('active');
-                btn.setAttribute('aria-selected', 'true');
-            } else {
-                btn.classList.remove('active');
-                btn.setAttribute('aria-selected', 'false');
-            }
-        }
-
-        for (var j = 0; j < panels.length; j++) {
-            var panel = panels[j];
-            var isMatchPanel = panel.getAttribute('id') === targetTabId;
-            if (isMatchPanel) {
-                panel.classList.add('active');
-                panel.style.setProperty('display', 'block', 'important');
-            } else {
-                panel.classList.remove('active');
-                panel.style.setProperty('display', 'none', 'important');
-            }
-        }
-    };
-    </script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- Minimal Header Navigation -->
-    <header class="site-header" id="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo" aria-label="Isomorphic Home">
-                <img src="assets/isomorphic-icon.png" alt="Isomorphic Emblem" class="site-logo-icon" width="26" height="26">
-                <span class="logo-text">isomorphic<span class="dot-in">.in</span></span>
+    <!-- Header -->
+    <header class="site-header" id="mainHeader">
+        <div class="header-inner">
+            <a href="index.html" class="header-brand" aria-label="Isomorphic Home">
+                <span class="header-logo-wrap">
+                    <img src="assets/isomorphic-logo.png" alt="Isomorphic" class="header-logo-img">
+                    <span class="header-eye-socket header-eye-socket--left" aria-hidden="true"><img src="assets/omo-pupil.png" alt="" class="header-omo-pupil" id="headerPupilLeft"></span>
+                    <span class="header-eye-socket header-eye-socket--right" aria-hidden="true"><img src="assets/omo-pupil.png" alt="" class="header-omo-pupil" id="headerPupilRight"></span>
+                </span>
             </a>
 
-            <nav class="nav-links" id="nav-menu">
-                <a href="#platform">Admin Portal</a>
-                <a href="#chatbot-showcase">Chatbot Features</a>
-                <a href="#services">Services</a>
-                <a href="#solutions">Solutions</a>
-                <a href="#process">How It Works</a>
-                <a href="#security">Security</a>
-                <a href="#faq">FAQ</a>
-                <a href="#founders">Leadership</a>
-                <a href="#contact">Contact</a>
+            <nav class="header-nav" aria-label="Main Navigation">
+                <div class="nav-item">
+                    <button type="button" class="nav-link-btn" aria-haspopup="true">
+                        <span>Products</span>
+                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-dropdown">
+                        <a href="platform.html" class="dropdown-link">
+                            <span class="dropdown-link-title">AI Chatbots (IsoChat)</span>
+                            <span class="dropdown-link-desc">Grounded RAG chatbot &amp; voice assistant</span>
+                        </a>
+                        <a href="portals.html" class="dropdown-link">
+                            <span class="dropdown-link-title">Bot &amp; Tenant Portals</span>
+                            <span class="dropdown-link-desc">Multi-tenant admin, ingestion &amp; analytics console</span>
+                        </a>
+                        <a href="cloud-kitchen.html" class="dropdown-link">
+                            <span class="dropdown-link-title">Cloud Kitchen &amp; Store Apps</span>
+                            <span class="dropdown-link-desc">KDS, aggregator sync &amp; outlet management</span>
+                        </a>
+                        <a href="gym-management.html" class="dropdown-link">
+                            <span class="dropdown-link-title">Gym Management Apps</span>
+                            <span class="dropdown-link-desc">QR check-in, class booking &amp; member billing</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <button type="button" class="nav-link-btn" aria-haspopup="true">
+                        <span>Custom Builds</span>
+                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-dropdown">
+                        <a href="services.html#webapps" class="dropdown-link">
+                            <span class="dropdown-link-title">Custom Web Apps</span>
+                            <span class="dropdown-link-desc">Client portals, internal dashboards &amp; SaaS platforms</span>
+                        </a>
+                        <a href="services.html#mobile" class="dropdown-link">
+                            <span class="dropdown-link-title">Mobile Apps</span>
+                            <span class="dropdown-link-desc">iOS, Android &amp; offline-capable field apps</span>
+                        </a>
+                        <a href="services.html#websites" class="dropdown-link">
+                            <span class="dropdown-link-title">Custom Websites</span>
+                            <span class="dropdown-link-desc">Brand websites, storefronts &amp; institutional portals</span>
+                        </a>
+                        <a href="services.html#ai" class="dropdown-link">
+                            <span class="dropdown-link-title">Applied AI Systems</span>
+                            <span class="dropdown-link-desc">Private LLMs, OCR pipelines &amp; custom agents</span>
+                        </a>
+                    </div>
+                </div>
+
+                <a href="solutions.html" class="nav-link-direct">Solutions</a>
+
+                <div class="nav-item">
+                    <button type="button" class="nav-link-btn" aria-haspopup="true">
+                        <span>Company</span>
+                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-dropdown">
+                        <a href="about.html" class="dropdown-link">
+                            <span class="dropdown-link-title">About &amp; Leadership</span>
+                            <span class="dropdown-link-desc">Meet the founders and engineering team</span>
+                        </a>
+                        <a href="security.html" class="dropdown-link">
+                            <span class="dropdown-link-title">Security &amp; Governance</span>
+                            <span class="dropdown-link-desc">Tenant isolation, RBAC &amp; encryption</span>
+                        </a>
+                        <a href="contact.html" class="dropdown-link">
+                            <span class="dropdown-link-title">Contact</span>
+                            <span class="dropdown-link-desc">Scope a custom build or product demo</span>
+                        </a>
+                    </div>
+                </div>
             </nav>
 
-            <div class="nav-actions">
-                <a href="#contact" class="btn btn-primary btn-sm">
-                    Book a Demo
-                </a>
-                <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="nav-menu" type="button">
-                    <span class="toggle-bars">
-                        <span></span>
-                        <span></span>
-                    </span>
-                    <span>Menu</span>
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-primary btn-sm">Book a call</a>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
                 </button>
             </div>
         </div>
     </header>
 
+    <div class="mobile-drawer">
+        <a href="index.html" class="mobile-nav-link active">Home</a>
+        <a href="#products" class="mobile-nav-link">Products</a>
+        <a href="platform.html" class="mobile-nav-link">IsoChat &amp; IsoPortal</a>
+        <a href="services.html" class="mobile-nav-link">Custom Software &amp; Services</a>
+        <a href="solutions.html" class="mobile-nav-link">Solutions</a>
+        <a href="security.html" class="mobile-nav-link">Security</a>
+        <a href="about.html" class="mobile-nav-link">About &amp; Team</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px;">
+            <a href="contact.html" class="btn btn-primary btn-lg">Book a call</a>
+        </div>
+    </div>
+
     <main>
-        <!-- Hero Section -->
-        <section class="hero-section">
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <div class="hero-badge">
-                        <span>✦ Enterprise Conversational AI Platform</span>
+        <!-- Warm Editorial Hero -->
+        <section class="hero-editorial">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <div class="hero-pill hero-animate">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span>AI Products &amp; Custom Software Studio</span>
+                        </div>
+                        <h1 class="hero-title hero-animate">
+                            Products and custom software built to ship.
+                        </h1>
+                        <p class="hero-desc hero-animate-delay-1">
+                            Isomorphic builds production AI products and bespoke applications, from conversational chatbots and multi-tenant portals to cloud kitchen systems, gym apps, storefronts, and document AI.
+                        </p>
+                        <div class="hero-actions hero-animate-delay-2">
+                            <a href="contact.html" class="btn btn-primary btn-lg">Book a call</a>
+                            <a href="#products" class="btn btn-outline btn-lg">Explore all products</a>
+                        </div>
+                        <div class="hero-trust hero-animate-delay-3">
+                            <span><strong>100%</strong> source ownership on custom builds</span>
+                            <span><strong>Multi-tenant</strong> isolated AI &amp; data</span>
+                        </div>
                     </div>
 
-                    <h1 class="hero-title">
-                        Intelligent AI Chatbots Trained On <span class="accent-text">Your Exact Data.</span>
-                    </h1>
+                    <div class="hero-stage hero-animate-delay-2">
+                        <div class="hero-portal-frame">
+                            <img src="assets/portal-screenshot.png" alt="IsoPortal Bot Analytics Dashboard">
+                        </div>
+                        <div class="hero-chat-float">
+                            <img src="assets/chatbot-screenshot-rounded.png" alt="IsoChat Conversational Assistant">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                    <p class="hero-subtitle">
-                        We build, deploy, and manage bespoke conversational AI systems for any industry. Deflect 80%+ of repetitive customer and user inquiries, deliver 24/7 accurate answers with verified citations, and audit every conversation in real time.
+        <!-- Clients Horizontal Marquee (Real Companies & Logos) -->
+        <section class="clients-section" aria-label="Clients and technology partners">
+            <div class="clients-label">Trusted by product teams &amp; powered by modern infrastructure</div>
+            <div class="clients-marquee">
+                <div class="clients-track">
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.591-7.305z"/></svg>
+                        <span>Stripe</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5L23.5 21.5H0.5L12 1.5z"/></svg>
+                        <span>Vercel</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.337 3.415c-.174-.134-.42-.073-.523.12-.103.195-1.08 2.027-1.08 2.027s-.95-1.693-1.055-1.866c-.105-.174-.346-.234-.52-.12-.175.115-.236.348-.128.523l1.294 2.307-2.66 13.788 7.515 1.464 2.805-14.544-5.648-3.699zm-5.41 1.72c-.23-.15-.535-.08-.675.154L4.26 13.63l2.928 5.21 2.753-14.274c.032-.163-.04-.33-.014-.431z"/></svg>
+                        <span>Shopify</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.06 16.51L7.49 20.94A10.02 10.02 0 0 1 3.06 16.51zm-.8-3.15l8.38 8.38c-.44.08-.89.13-1.35.15L2.11 14.71c.02-.46.07-.91.15-1.35zm.53-2.99l10.84 10.84c-.39.15-.79.28-1.2.38L2.41 11.57c.1-.41.23-.81.38-1.2zm1.19-2.7l12.35 12.35c-.33.24-.68.45-1.05.64L3.34 8.72c.19-.37.4-.72.64-1.05zm9.97-5.63A10 10 0 0 1 22 12c0 2.13-.67 4.11-1.81 5.73L6.27 3.81A9.96 9.96 0 0 1 13.95 2.04z"/></svg>
+                        <span>Linear</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.14c-.093-.514.28-.887.747-.933z"/></svg>
+                        <span>Notion</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.5 2a3.5 3.5 0 0 0 0 7H12V2H8.5zm0 7a3.5 3.5 0 0 0 0 7H12V9H8.5zm0 7a3.5 3.5 0 1 0 3.5 3.5V16H8.5zM12 2v7h3.5a3.5 3.5 0 1 0 0-7H12zm3.5 7a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg>
+                        <span>Figma</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21.8c-.6.8-1.9.4-1.9-.6V13H4.8c-1.1 0-1.7-1.3-1-2.1L12.5 2.2c.6-.8 1.9-.4 1.9.6V11h6.8c1.1 0 1.7 1.3 1 2.1l-8.7 8.7z"/></svg>
+                        <span>Supabase</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.5 2L5 14h6l-1.5 8L19 10h-6l1.5-8z"/></svg>
+                        <span>Razorpay</span>
+                    </span>
+                    <!-- Duplicate track for seamless loop -->
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.591-7.305z"/></svg>
+                        <span>Stripe</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5L23.5 21.5H0.5L12 1.5z"/></svg>
+                        <span>Vercel</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.337 3.415c-.174-.134-.42-.073-.523.12-.103.195-1.08 2.027-1.08 2.027s-.95-1.693-1.055-1.866c-.105-.174-.346-.234-.52-.12-.175.115-.236.348-.128.523l1.294 2.307-2.66 13.788 7.515 1.464 2.805-14.544-5.648-3.699zm-5.41 1.72c-.23-.15-.535-.08-.675.154L4.26 13.63l2.928 5.21 2.753-14.274c.032-.163-.04-.33-.014-.431z"/></svg>
+                        <span>Shopify</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.06 16.51L7.49 20.94A10.02 10.02 0 0 1 3.06 16.51zm-.8-3.15l8.38 8.38c-.44.08-.89.13-1.35.15L2.11 14.71c.02-.46.07-.91.15-1.35zm.53-2.99l10.84 10.84c-.39.15-.79.28-1.2.38L2.41 11.57c.1-.41.23-.81.38-1.2zm1.19-2.7l12.35 12.35c-.33.24-.68.45-1.05.64L3.34 8.72c.19-.37.4-.72.64-1.05zm9.97-5.63A10 10 0 0 1 22 12c0 2.13-.67 4.11-1.81 5.73L6.27 3.81A9.96 9.96 0 0 1 13.95 2.04z"/></svg>
+                        <span>Linear</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.14c-.093-.514.28-.887.747-.933z"/></svg>
+                        <span>Notion</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.5 2a3.5 3.5 0 0 0 0 7H12V2H8.5zm0 7a3.5 3.5 0 0 0 0 7H12V9H8.5zm0 7a3.5 3.5 0 1 0 3.5 3.5V16H8.5zM12 2v7h3.5a3.5 3.5 0 1 0 0-7H12zm3.5 7a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg>
+                        <span>Figma</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21.8c-.6.8-1.9.4-1.9-.6V13H4.8c-1.1 0-1.7-1.3-1-2.1L12.5 2.2c.6-.8 1.9-.4 1.9.6V11h6.8c1.1 0 1.7 1.3 1 2.1l-8.7 8.7z"/></svg>
+                        <span>Supabase</span>
+                    </span>
+                    <span class="client-logo-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.5 2L5 14h6l-1.5 8L19 10h-6l1.5-8z"/></svg>
+                        <span>Razorpay</span>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unified Products Section (Image-Only Vertical Auto-Scrolling Showcase) -->
+        <section class="section" id="products">
+            <div class="container">
+                <div class="reveal">
+                    <div class="eyebrow">Products &amp; Custom Apps</div>
+                    <h2 class="section-heading">Software and AI products built for real operations.</h2>
+                    <div class="filter-bar" role="tablist" aria-label="Select product category">
+                        <button type="button" class="filter-btn active" data-vertical-cat="portals" role="tab" aria-selected="true">Bot &amp; Tenant Portals</button>
+                        <button type="button" class="filter-btn" data-vertical-cat="chatbots" role="tab" aria-selected="false">AI Chatbots</button>
+                        <button type="button" class="filter-btn" data-vertical-cat="kitchen" role="tab" aria-selected="false">Cloud Kitchen &amp; Store</button>
+                        <button type="button" class="filter-btn" data-vertical-cat="gym" role="tab" aria-selected="false">Gym Management</button>
+                        <button type="button" class="filter-btn" data-vertical-cat="websites" role="tab" aria-selected="false">Custom Websites</button>
+                        <button type="button" class="filter-btn" data-vertical-cat="docai" role="tab" aria-selected="false">Document AI</button>
+                    </div>
+                </div>
+
+                <div class="horizontal-showcase reveal" id="horizontalShowcase" aria-live="polite">
+                    <div class="horizontal-track" id="horizontalTrack"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Engineering Ledger -->
+        <section class="section section-white" id="capabilities">
+            <div class="container">
+                <div class="split-ledger">
+                    <div class="split-sticky reveal">
+                        <div class="eyebrow">Custom Engineering</div>
+                        <h2 class="section-heading">Custom software built around how your business operates.</h2>
+                        <p class="section-lead">
+                            Clients hire Isomorphic to design, architect, and ship bespoke websites, web apps, mobile apps, and private AI systems tailored to their operations.
+                        </p>
+                        <div style="margin-top: 24px;">
+                            <a href="services.html" class="btn btn-primary btn-sm">See engineering services</a>
+                        </div>
+                    </div>
+
+                    <div class="ledger-list reveal">
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Custom Web Apps &amp; Client Portals</h3>
+                                <p>Multi-tenant SaaS products, booking engines, B2B portals, and internal dashboards engineered with clean APIs, SSO, and role-based permissions.</p>
+                            </div>
+                            <div class="ledger-meta">React, Next.js, FastAPI</div>
+                        </div>
+
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Custom Websites &amp; Storefronts</h3>
+                                <p>Brand flagship websites, product launch sites, and custom e-commerce storefronts built from scratch with bespoke layouts and fast page loads.</p>
+                            </div>
+                            <div class="ledger-meta">Bespoke UI &amp; Commerce</div>
+                        </div>
+
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Mobile &amp; Cross-Platform Apps</h3>
+                                <p>iOS and Android applications for consumers and field teams with offline-first sync, biometric login, camera workflows, and push notifications.</p>
+                            </div>
+                            <div class="ledger-meta">React Native, Flutter</div>
+                        </div>
+
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Private AI &amp; Automation Pipelines</h3>
+                                <p>Custom RAG search, document OCR extraction, internal copilots, and workflow automation deployed securely on your own cloud or VPC.</p>
+                            </div>
+                            <div class="ledger-meta">pgvector, Private LLMs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sequential 4-Step Delivery Timeline -->
+        <section class="section section-soft" id="process">
+            <div class="container">
+                <div class="reveal">
+                    <div class="eyebrow">Delivery Process</div>
+                    <h2 class="section-heading">From brief to production software.</h2>
+                    <p class="section-lead">
+                        You work directly with the engineers designing and writing your software, with working staging builds every week.
                     </p>
+                </div>
 
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary btn-lg">
-                            Request Custom Demo &rarr;
-                        </a>
-                        <a href="#platform" class="btn btn-outline btn-lg">
-                            Explore Admin Portal &rarr;
-                        </a>
+                <div class="timeline reveal">
+                    <div class="timeline-step">
+                        <div class="timeline-num">01</div>
+                        <h3>Scope &amp; Architecture</h3>
+                        <p>We map your workflows, user roles, integrations, and data model into a concrete technical plan and timeline.</p>
                     </div>
-
-                    <div class="trust-pills">
-                        <span class="pill-item">✓ 100% Private Vector Isolation</span>
-                        <span class="pill-item">✓ Zero Hallucination Guarantee</span>
-                        <span class="pill-item">✓ Voice STT &amp; Audio TTS</span>
-                        <span class="pill-item">✓ SLA &amp; Grievance Escalation</span>
-                        <span class="pill-item">✓ Live on Your Website in 48 Hours</span>
+                    <div class="timeline-step">
+                        <div class="timeline-num">02</div>
+                        <h3>Interface Design</h3>
+                        <p>Bespoke wireframes and UI systems tailored to your brand and real user tasks, never generic templates.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-num">03</div>
+                        <h3>Full-Stack &amp; AI Build</h3>
+                        <p>Iterative weekly builds across frontend, backend APIs, mobile clients, and AI pipelines on live staging URLs.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-num">04</div>
+                        <h3>Launch &amp; Handover</h3>
+                        <p>Production deployment on your cloud or ours, security hardening, full repository ownership, and ongoing support.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Administrative Portal Deep-Dive Showcase Section (Interactive Tabs) -->
-        <section id="platform" class="showcase-section">
+        <!-- FAQ -->
+        <section class="section section-white" id="faq">
             <div class="container">
-                <div class="section-title-wrap">
-                    <span class="section-eyebrow">Enterprise Administrative Portal</span>
-                    <h2>Comprehensive Admin &amp; AI Governance Suite</h2>
-                    <p>Explore real screenshots of our live administrative portal &mdash; inspect bot latency telemetry, manage human grievance escalations, calibrate GenAI models, and enforce role-based access control.</p>
-                </div>
+                <div class="faq-layout">
+                    <div class="reveal">
+                        <div class="eyebrow">FAQ</div>
+                        <h2 class="section-heading">Common questions</h2>
+                        <p class="section-lead">
+                            Clear answers about our products and custom software engineering services.
+                        </p>
+                    </div>
 
-                <!-- Sleek Minimal Showcase Tab Navigation -->
-                <div class="showcase-tabs-nav" role="tablist" aria-label="Portal Navigation Tabs">
-                    <button class="showcase-tab-btn active" data-tab="tab-performance" role="tab" aria-selected="true" type="button" onclick="window.switchShowcaseTab('tab-performance')">
-                        <span class="tab-icon">⚡</span>
-                        <span class="tab-label">Performance</span>
-                    </button>
-                    <button class="showcase-tab-btn" data-tab="tab-grievances" role="tab" aria-selected="false" type="button" onclick="window.switchShowcaseTab('tab-grievances')">
-                        <span class="tab-icon">🎫</span>
-                        <span class="tab-label">Grievances &amp; Tickets</span>
-                    </button>
-                    <button class="showcase-tab-btn" data-tab="tab-analytics" role="tab" aria-selected="false" type="button" onclick="window.switchShowcaseTab('tab-analytics')">
-                        <span class="tab-icon">📊</span>
-                        <span class="tab-label">Deflection Analytics</span>
-                    </button>
-                    <button class="showcase-tab-btn" data-tab="tab-genai" role="tab" aria-selected="false" type="button" onclick="window.switchShowcaseTab('tab-genai')">
-                        <span class="tab-icon">🧠</span>
-                        <span class="tab-label">GenAI Studio</span>
-                    </button>
-                    <button class="showcase-tab-btn" data-tab="tab-roles" role="tab" aria-selected="false" type="button" onclick="window.switchShowcaseTab('tab-roles')">
-                        <span class="tab-icon">🛡️</span>
-                        <span class="tab-label">Roles &amp; RBAC</span>
-                    </button>
-                    <button class="showcase-tab-btn" data-tab="tab-ingestion" role="tab" aria-selected="false" type="button" onclick="window.switchShowcaseTab('tab-ingestion')">
-                        <span class="tab-icon">📁</span>
-                        <span class="tab-label">Ingestion Pipeline</span>
-                    </button>
-                    <button class="showcase-tab-btn" data-tab="tab-conversations" role="tab" aria-selected="false" type="button" onclick="window.switchShowcaseTab('tab-conversations')">
-                        <span class="tab-icon">📜</span>
-                        <span class="tab-label">Audit Logs</span>
-                    </button>
-                </div>
-
-                <!-- TAB 1: BOT PERFORMANCE & TELEMETRY -->
-                <div id="tab-performance" class="showcase-tab-panel active">
-                    <div class="showcase-tab-grid">
-                        <div class="screen-card portal-card">
-                            <div class="screen-card-header">
-                                <div class="traffic-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
+                    <div class="faq-list reveal">
+                        <div class="faq-item">
+                            <button type="button" class="faq-question">
+                                <span>Is Isomorphic only a chatbot company?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    No. Isomorphic is an AI products and custom software engineering company. Alongside IsoChat and IsoPortal, we build IsoDocs, IsoSync, and custom websites, web applications, mobile apps, and private AI systems.
                                 </div>
-                                <span class="screen-title">Isomorphic Portal &mdash; Bot Performance &amp; Latency Telemetry</span>
-                                <button class="zoom-hint-btn" data-img="assets/portal-performance.png" data-title="Bot Performance &amp; Latency Telemetry">🔍 Zoom</button>
-                            </div>
-                            <div class="screen-image-wrap">
-                                <img src="assets/portal-performance.png" alt="Bot Performance Telemetry Screenshot" class="showcase-img portal-img zoomable-screenshot" loading="lazy">
-                            </div>
-                            <div class="screen-caption">
-                                <strong>Performance Telemetry:</strong> Real-time sub-second latency breakdown, Time-to-First-Token (TTFT), MongoDB Atlas vector recall speeds, cache hit ratios, and slowest query traces.
                             </div>
                         </div>
 
-                        <div class="showcase-side-cards">
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">⚡ Sub-Second TTFT Benchmark</span>
-                                    <span class="pill-card-stat">180ms</span>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question">
+                                <span>Can we license a single product or commission a custom build?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Both. You can deploy any Isomorphic product standalone, combine them, or commission a fully custom web app, mobile app, or website built to your exact specifications.
                                 </div>
-                                <p>Streaming token responses begin rendering in under 200ms. Live latency waterfall isolates embedding, vector search, LLM inference, and API gateway serialization.</p>
                             </div>
+                        </div>
 
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">📊 Percentile Latency SLA</span>
-                                    <span class="pill-card-stat">99.98% Uptime</span>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question">
+                                <span>Do we own the source code for custom software projects?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Yes. For custom software, websites, and applications, you receive full repository ownership, documentation, and deployment control on your own cloud infrastructure.
                                 </div>
-                                <p>Track P50, P90, P95, and P99 tail latency distributions with automated threshold alerting and token burn cost tracking.</p>
                             </div>
+                        </div>
 
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🔍 Slow Query Tracer &amp; Caching</span>
-                                    <span class="pill-card-stat">41.5% Cache Hit</span>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question">
+                                <span>How do you handle data security and tenant isolation?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <div class="faq-answer-inner">
+                                    Every environment uses strict tenant isolation, encryption in transit and at rest, role-based access control, and zero training of third-party public models on your proprietary data.
                                 </div>
-                                <p>Inspect complex long-tail queries with deep latency bottleneck analysis, Redis query cache hits, and semantic similarity matching.</p>
                             </div>
                         </div>
                     </div>
                 </div>
-
-                <!-- TAB 2: GRIEVANCES & TICKETS -->
-                <div id="tab-grievances" class="showcase-tab-panel">
-                    <div class="showcase-tab-grid">
-                        <div class="screen-card portal-card">
-                            <div class="screen-card-header">
-                                <div class="traffic-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
-                                </div>
-                                <span class="screen-title">Isomorphic Portal &mdash; Grievance &amp; Support Ticket Escalation</span>
-                                <button class="zoom-hint-btn" data-img="assets/portal-grievances.png" data-title="Grievances &amp; Ticket Escalation">🔍 Zoom</button>
-                            </div>
-                            <div class="screen-image-wrap">
-                                <img src="assets/portal-grievances.png" alt="Grievances and Ticket Escalation Management Screenshot" class="showcase-img portal-img zoomable-screenshot" loading="lazy">
-                            </div>
-                            <div class="screen-caption">
-                                <strong>Grievances &amp; Ticket Management:</strong> Automated human handoff from bot sessions, multi-department triage (Finance, Exams, Housing, Admissions), priority queues, and staff resolution workflows.
-                            </div>
-                        </div>
-
-                        <div class="showcase-side-cards">
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🎫 Automated Bot-to-Human Handoff</span>
-                                    <span class="pill-card-stat">Zero Dropoff</span>
-                                </div>
-                                <p>When visitors request human assistance or submit negative feedback, a ticket is automatically spawned with full transcript context and student/client metadata.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🏢 Multi-Department Routing</span>
-                                    <span class="pill-card-stat">8 Categories</span>
-                                </div>
-                                <p>Automatically tags and assigns tickets to Examination Cell, Finance &amp; Accounts, Housing, or Registrar staff with priority tiers (Urgent, High, Medium, Low).</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">⏱️ Resolution SLA &amp; Notes</span>
-                                    <span class="pill-card-stat">Audit Ready</span>
-                                </div>
-                                <p>Staff can claim tickets in 1 click, append internal notes, adjust resolution status (Open, In Progress, Resolved, Closed), and track resolution times.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- TAB 3: DEFLECTION ANALYTICS -->
-                <div id="tab-analytics" class="showcase-tab-panel">
-                    <div class="showcase-tab-grid">
-                        <div class="screen-card portal-card">
-                            <div class="screen-card-header">
-                                <div class="traffic-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
-                                </div>
-                                <span class="screen-title">Isomorphic Portal &mdash; Analytics &amp; Deflection Telemetry</span>
-                                <button class="zoom-hint-btn" data-img="assets/portal-screenshot.png" data-title="Analytics &amp; Deflection Telemetry">🔍 Zoom</button>
-                            </div>
-                            <div class="screen-image-wrap">
-                                <img src="assets/portal-screenshot.png" alt="Analytics and Deflection Dashboard Screenshot" class="showcase-img portal-img zoomable-screenshot" loading="lazy">
-                            </div>
-                            <div class="screen-caption">
-                                <strong>Real-Time Analytics:</strong> Live inquiry volumes, 80%+ deflection rate benchmarks, user sentiment (CSAT) ratings, and top intent categories.
-                            </div>
-                        </div>
-
-                        <div class="showcase-side-cards">
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">📈 80%+ Automated Deflection</span>
-                                    <span class="pill-card-stat">87.4% Deflected</span>
-                                </div>
-                                <p>Monitor real-time deflection ratios across departments, reducing customer support tickets and repetitive phone calls around the clock.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">⭐ CSAT Sentiment Scorecard</span>
-                                    <span class="pill-card-stat">96.2% Positive</span>
-                                </div>
-                                <p>Real-time aggregation of thumbs up/down feedback and post-chat 5-star satisfaction ratings to quantify user delight.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">📊 Hourly &amp; Daily Traffic Trends</span>
-                                    <span class="pill-card-stat">Live Timeline</span>
-                                </div>
-                                <p>Discover peak usage hours, trending student/customer inquiry topics, and export telemetry reports in CSV format.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- TAB 4: GEN AI STUDIO -->
-                <div id="tab-genai" class="showcase-tab-panel">
-                    <div class="showcase-tab-grid">
-                        <div class="screen-card portal-card">
-                            <div class="screen-card-header">
-                                <div class="traffic-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
-                                </div>
-                                <span class="screen-title">Isomorphic Portal &mdash; Gen AI Hyperparameters &amp; Model Studio</span>
-                                <button class="zoom-hint-btn" data-img="assets/portal-genai.png" data-title="Gen AI Model Studio &amp; Hyperparameters">🔍 Zoom</button>
-                            </div>
-                            <div class="screen-image-wrap">
-                                <img src="assets/portal-genai.png" alt="Gen AI Settings and Model Tuning Modal Screenshot" class="showcase-img portal-img zoomable-screenshot" loading="lazy">
-                            </div>
-                            <div class="screen-caption">
-                                <strong>Gen AI Model Studio:</strong> Multi-LLM model configuration (Llama 3.3, Claude 3.5, Gemini 1.5, Titan Embeddings), system instructions, temperature, top-P, chunking size, and deterministic guardrails.
-                            </div>
-                        </div>
-
-                        <div class="showcase-side-cards">
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🧠 Multi-LLM Foundation Models</span>
-                                    <span class="pill-card-stat">Flexible Engine</span>
-                                </div>
-                                <p>Choose between Meta Llama 3.3 70B, Anthropic Claude 3.5 Sonnet, or Google Gemini with Amazon Titan 1024-dimensional embeddings.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🎛️ Hyperparameter Precision</span>
-                                    <span class="pill-card-stat">Hybrid Search</span>
-                                </div>
-                                <p>Calibrate temperature (0.0 to 1.0), top-P, chunk size (3000 chars), overlap size (1000 chars), and hybrid KNN / multi-match search weights.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🛡️ Strict Hallucination Guardrails</span>
-                                    <span class="pill-card-stat">Zero Hallucination</span>
-                                </div>
-                                <p>Custom fallback templates, prompt rewrite assistants, and strict bounding prompts ensuring answers are generated exclusively from verified context.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- TAB 5: RBAC & ROLES -->
-                <div id="tab-roles" class="showcase-tab-panel">
-                    <div class="showcase-tab-grid">
-                        <div class="screen-card portal-card">
-                            <div class="screen-card-header">
-                                <div class="traffic-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
-                                </div>
-                                <span class="screen-title">Isomorphic Portal &mdash; Global Roles &amp; Granular Permissions</span>
-                                <button class="zoom-hint-btn" data-img="assets/portal-roles.png" data-title="Roles &amp; Access Control Matrix">🔍 Zoom</button>
-                            </div>
-                            <div class="screen-image-wrap">
-                                <img src="assets/portal-roles.png" alt="Roles and RBAC Settings Screenshot" class="showcase-img portal-img zoomable-screenshot" loading="lazy">
-                            </div>
-                            <div class="screen-caption">
-                                <strong>Enterprise RBAC:</strong> Granular role-based access control, widget-level analytics permissions, navigation menu visibility control, and multi-tenant security isolation.
-                            </div>
-                        </div>
-
-                        <div class="showcase-side-cards">
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🔐 Role-Based Access Control</span>
-                                    <span class="pill-card-stat">5 Tier Roles</span>
-                                </div>
-                                <p>Enforce strict separation of duties between Super Admins, Tenant Admins, Support Leads, Support Agents, and Read-Only Analysts.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">📊 Widget-Level Security</span>
-                                    <span class="pill-card-stat">Granular Scopes</span>
-                                </div>
-                                <p>Control exact widget visibility per role: restrict cost metrics, slow query traces, or transcript exports to authorized team members.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🧭 Dynamic Navigation Menus</span>
-                                    <span class="pill-card-stat">Zero Exposure</span>
-                                </div>
-                                <p>Portal sidebars adapt in real time to each user's assigned role &mdash; unassigned routes and APIs are completely inaccessible.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- TAB 6: INGESTION MANAGER -->
-                <div id="tab-ingestion" class="showcase-tab-panel">
-                    <div class="showcase-tab-grid">
-                        <div class="screen-card portal-card">
-                            <div class="screen-card-header">
-                                <div class="traffic-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
-                                </div>
-                                <span class="screen-title">Isomorphic Portal &mdash; Ingestion Manager &amp; Vector Pipeline</span>
-                                <button class="zoom-hint-btn" data-img="assets/portal-ingestion.png" data-title="Ingestion Manager &amp; Vector Pipeline">🔍 Zoom</button>
-                            </div>
-                            <div class="screen-image-wrap">
-                                <img src="assets/portal-ingestion.png" alt="Ingestion Manager Screenshot" class="showcase-img portal-img zoomable-screenshot" loading="lazy">
-                            </div>
-                            <div class="screen-caption">
-                                <strong>Ingestion Manager:</strong> Automated web crawling, PDF/manual parsing, vector partition chunking, and live RAG similarity retrieval testing.
-                            </div>
-                        </div>
-
-                        <div class="showcase-side-cards">
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🔄 Automated Web Crawlers</span>
-                                    <span class="pill-card-stat">Continuous Sync</span>
-                                </div>
-                                <p>Index full website sitemaps, help center articles, and PDF catalogs with automated weekly recrawling to keep answers current.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🎯 Live Vector Recall Tester</span>
-                                    <span class="pill-card-stat">Cosine &amp; KNN</span>
-                                </div>
-                                <p>Test similarity retrieval scores on test queries before publishing changes live to users, verifying exact source chunks retrieved.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">📦 Isolated Vector Partitions</span>
-                                    <span class="pill-card-stat">100% Private</span>
-                                </div>
-                                <p>Each tenant's vector embeddings are strictly partitioned in dedicated MongoDB Atlas vector search indexes.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- TAB 7: CONVERSATION HISTORY & AUDIT LOGS -->
-                <div id="tab-conversations" class="showcase-tab-panel">
-                    <div class="showcase-tab-grid">
-                        <div class="screen-card portal-card">
-                            <div class="screen-card-header">
-                                <div class="traffic-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
-                                </div>
-                                <span class="screen-title">Isomorphic Portal &mdash; Conversation History &amp; Audit Archive</span>
-                                <button class="zoom-hint-btn" data-img="assets/portal-conversations.png" data-title="Conversation History &amp; Audit Trail">🔍 Zoom</button>
-                            </div>
-                            <div class="screen-image-wrap">
-                                <img src="assets/portal-conversations.png" alt="Conversation History and Audit Logs Screenshot" class="showcase-img portal-img zoomable-screenshot" loading="lazy">
-                            </div>
-                            <div class="screen-caption">
-                                <strong>Audit Trail &amp; Transcript Archive:</strong> Complete session timelines, verified citations, user sentiment flags, and full exportable audit logs.
-                            </div>
-                        </div>
-
-                        <div class="showcase-side-cards">
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">📜 Turn-by-Turn Audit Logs</span>
-                                    <span class="pill-card-stat">Full Trace</span>
-                                </div>
-                                <p>Inspect exact user prompts, model token outputs, intent triggers, and underlying vector documents cited for every turn.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">🔍 Sentiment &amp; Keyword Filtering</span>
-                                    <span class="pill-card-stat">Instant Search</span>
-                                </div>
-                                <p>Filter conversations by user thumbs feedback, dissatisfaction flags, escalation requests, date range, or keyword queries.</p>
-                            </div>
-
-                            <div class="feature-pill-card">
-                                <div class="pill-card-header">
-                                    <span class="pill-card-title">📥 Compliance Export</span>
-                                    <span class="pill-card-stat">CSV / JSON</span>
-                                </div>
-                                <p>Export sanitized session transcripts for internal compliance, quality assurance auditing, and stakeholder reporting.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </section>
 
-        <!-- Dedicated End-User Chatbot Feature Showcase Section -->
-        <section id="chatbot-showcase" class="chatbot-showcase-section">
+        <!-- Closing CTA -->
+        <section class="section-soft" style="padding-block: 64px;">
             <div class="container">
-                <div class="section-title-wrap">
-                    <span class="section-eyebrow" style="color: var(--color-accent);">End-User Chatbot Widget</span>
-                    <h2>Intelligent Conversational Experience Built for Engagement</h2>
-                    <p>Equipped with hands-free voice dictation, natural text-to-speech audio, deterministic source citations, and 1-click advisor escalation.</p>
-                </div>
-
-                <div class="chatbot-dual-layout">
-                    <!-- LEFT: Real Full-Size Production Chatbot Widget -->
-                    <div class="chatbot-preview-holder">
-                        <div class="chatbot-widget-showcase">
-                            <div class="chatbot-widget-toolbar">
-                                <div class="traffic-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
-                                </div>
-                                <span class="screen-title">Isomorphic AI &mdash; Live Production Chatbot</span>
-                                <button class="zoom-hint-btn" data-img="assets/chatbot-screenshot.png" data-title="Isomorphic AI Live Chatbot Widget (Full Production Size)">🔍 Zoom</button>
-                            </div>
-                            <div class="chatbot-widget-img-container">
-                                <img src="assets/chatbot-screenshot.png" alt="Isomorphic AI Live Chatbot Widget" class="chatbot-full-img zoomable-screenshot" data-img="assets/chatbot-screenshot.png" data-title="Isomorphic AI Live Chatbot Widget (Full Production Size)" loading="lazy">
-                            </div>
-                            <div class="chatbot-widget-caption">
-                                <strong>Production AI Widget:</strong> 1-line script embed with real-time speech mic, instant audio playback, starter chips, verified citations, and thumbs feedback.
-                            </div>
-                        </div>
+                <div class="closing-cta reveal">
+                    <div>
+                        <h2 class="section-heading">Ready to build your product or custom software?</h2>
+                        <p class="section-lead" style="margin-top: 8px;">Speak directly with our engineering team about a custom app, website, or product demo.</p>
                     </div>
-
-                    <!-- RIGHT: Chatbot Core Feature Matrix (6 Feature Cards) -->
-                    <div class="chatbot-features-grid">
-                        <div class="cb-feature-box">
-                            <div class="cb-feature-icon">🎙️</div>
-                            <h4>Speech-to-Text (STT) Voice Mic</h4>
-                            <p>Visitors can speak naturally using hands-free voice recognition with real-time waveform animation and noise filtering.</p>
-                            <span class="voice-pulse-badge"><span class="voice-pulse-dot"></span> Hands-Free STT</span>
-                        </div>
-
-                        <div class="cb-feature-box">
-                            <div class="cb-feature-icon">🔊</div>
-                            <h4>Natural Text-to-Speech (TTS)</h4>
-                            <p>One-click audio voice playback on any response allows users to listen to complex multi-step instructions on the go.</p>
-                        </div>
-
-                        <div class="cb-feature-box">
-                            <div class="cb-feature-icon">📌</div>
-                            <h4>Deterministic RAG Citations</h4>
-                            <p>Every response displays exact source document references (e.g. <em>Handbook &sect;4.2</em>) with clickable links for verification.</p>
-                        </div>
-
-                        <div class="cb-feature-box">
-                            <div class="cb-feature-icon">👍</div>
-                            <h4>Per-Message CSAT Feedback</h4>
-                            <p>Real-time thumbs up / down sentiment buttons with optional feedback reason collection to constantly refine bot answers.</p>
-                        </div>
-
-                        <div class="cb-feature-box">
-                            <div class="cb-feature-icon">👤</div>
-                            <h4>1-Click Advisor Escalation</h4>
-                            <p>Seamless transfer to human support staff with pre-filled student/visitor details, automatically generating portal tickets.</p>
-                        </div>
-
-                        <div class="cb-feature-box">
-                            <div class="cb-feature-icon">⭐</div>
-                            <h4>5-Star CSAT &amp; Transcript Export</h4>
-                            <p>Interactive session-end survey collecting satisfaction ratings, with 1-click support transcript PDF/text download.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- Core Services Section -->
-        <section id="services" class="services-section">
-            <div class="container">
-                <div class="section-title-wrap">
-                    <span class="section-eyebrow">What We Deliver</span>
-                    <h2>Full-Stack Conversational AI Services</h2>
-                    <p>We handle end-to-end data engineering, prompt design, widget embedding, and continuous accuracy monitoring for your organization.</p>
-                </div>
-
-                <div class="services-grid-six">
-                    <div class="service-box">
-                        <div class="service-icon">📁</div>
-                        <h3>Proprietary Ingestion &amp; RAG</h3>
-                        <p>We index your website URLs, Notion databases, support tickets, and PDF catalogs into private vector search with verified citations.</p>
-                    </div>
-
-                    <div class="service-box">
-                        <div class="service-icon">🎙️</div>
-                        <h3>Voice &amp; Web Widget Embed</h3>
-                        <p>A fast, 1-line embed script equipped with Speech-to-Text voice mic, natural Text-to-Speech audio playback, and quick-reply chips.</p>
-                    </div>
-
-                    <div class="service-box">
-                        <div class="service-icon">📊</div>
-                        <h3>Admin Portal &amp; Telemetry</h3>
-                        <p>Dedicated dashboard to monitor conversation telemetry, view deflection metrics, inspect session sentiment, and update rules.</p>
-                    </div>
-
-                    <div class="service-box">
-                        <div class="service-icon">🛡️</div>
-                        <h3>Strict Guardrails &amp; Safety</h3>
-                        <p>Custom safety boundaries to eliminate hallucinations, prevent prompt injection, and guarantee 99.9% uptime reliability.</p>
-                    </div>
-
-                    <div class="service-box">
-                        <div class="service-icon">🔄</div>
-                        <h3>Automated Weekly Crawlers</h3>
-                        <p>Continuous synchronization with your knowledge bases, sitemaps, and help center articles to keep answers constantly up to date.</p>
-                    </div>
-
-                    <div class="service-box">
-                        <div class="service-icon">📝</div>
-                        <h3>Lead Capture &amp; CSAT Surveys</h3>
-                        <p>Interactive session-end surveys that collect visitor emails, phone numbers, and 5-star satisfaction ratings directly into your CRM.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Industry Solutions Section -->
-        <section id="solutions" class="solutions-section">
-            <div class="container">
-                <div class="section-title-wrap">
-                    <span class="section-eyebrow">Industry Solutions</span>
-                    <h2>Tailored For Any Business Workflow</h2>
-                    <p>Our custom vector pipelines are tuned specifically for the specialized vocabulary, compliance standards, and workflows of your sector.</p>
-                </div>
-
-                <div class="solutions-grid-three">
-                    <div class="solution-card">
-                        <div class="sol-icon">🎓</div>
-                        <h4>Higher Education &amp; Student Services</h4>
-                        <p>Automate student inquiries across admissions, financial aid (FAFSA), registrar deadlines, academic advising, and campus IT support.</p>
-                    </div>
-                    <div class="solution-card">
-                        <div class="sol-icon">🛍️</div>
-                        <h4>E-Commerce &amp; Retail</h4>
-                        <p>Handle order tracking, size advice, return policies, and product recommendations 24/7 without support agent bottlenecks.</p>
-                    </div>
-                    <div class="solution-card">
-                        <div class="sol-icon">💻</div>
-                        <h4>SaaS &amp; Tech Platforms</h4>
-                        <p>Answer complex API questions, troubleshoot error codes, and onboard trial users with verified documentation citations.</p>
-                    </div>
-                    <div class="solution-card">
-                        <div class="sol-icon">🏥</div>
-                        <h4>Healthcare &amp; Clinics</h4>
-                        <p>Triage non-emergency patient FAQs, provide clinic directions, and direct visitors to verified scheduling portals.</p>
-                    </div>
-                    <div class="solution-card">
-                        <div class="sol-icon">⚖️</div>
-                        <h4>Finance, Legal &amp; Compliance</h4>
-                        <p>Strictly compliant, zero-hallucination document search with automated citations to official clauses, contracts, and terms.</p>
-                    </div>
-                    <div class="solution-card">
-                        <div class="sol-icon">🏢</div>
-                        <h4>B2B Agencies &amp; Enterprise Services</h4>
-                        <p>Qualify inbound website prospects, capture booking details, and present portfolio case studies around the clock.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- How It Works Section -->
-        <section id="process" class="process-section">
-            <div class="container">
-                <div class="section-title-wrap">
-                    <span class="section-eyebrow">Turnkey Deployment</span>
-                    <h2>Live On Your Website In 4 Simple Steps</h2>
-                    <p>From your raw documentation to an active, finely tuned conversational AI assistant in under 48 hours.</p>
-                </div>
-
-                <div class="process-steps-four">
-                    <div class="step-card">
-                        <div class="step-num">01</div>
-                        <h3>Share Your Sources</h3>
-                        <p>Provide your documentation URLs, PDFs, or FAQs. We structure and index your knowledge base.</p>
-                    </div>
-                    <div class="step-card">
-                        <div class="step-num">02</div>
-                        <h3>Calibrate Rules &amp; Voice</h3>
-                        <p>We configure custom prompts, brand tone, safety filters, voice synthesis, and lead capture surveys.</p>
-                    </div>
-                    <div class="step-card">
-                        <div class="step-num">03</div>
-                        <h3>Embed 1 Line of Code</h3>
-                        <p>Paste a single lightweight script tag onto your website, LMS, WordPress, Shopify, or custom stack.</p>
-                    </div>
-                    <div class="step-card">
-                        <div class="step-num">04</div>
-                        <h3>Audit &amp; Scale</h3>
-                        <p>Monitor conversation deflection, track CSAT ratings, and update Q&amp;A rules live in your admin portal.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Security & Compliance Section -->
-        <section id="security" class="security-section">
-            <div class="container">
-                <div class="security-card">
-                    <div class="security-content">
-                        <span class="section-eyebrow" style="color: var(--color-accent);">Enterprise Security</span>
-                        <h2>Zero Data Leakage. 100% Isolated Tenants.</h2>
-                        <p>We treat your proprietary organizational data and customer conversations with the highest standard of privacy and security.</p>
-                        
-                        <div class="security-features-list">
-                            <div class="sec-item">
-                                <strong>🔒 Isolated Vector Tenants:</strong> Your files and user queries are stored in private database containers and never shared across instances.
-                            </div>
-                            <div class="sec-item">
-                                <strong>🚫 No Public LLM Training:</strong> Your documents and logs are strictly protected and never used to train public foundation models.
-                            </div>
-                            <div class="sec-item">
-                                <strong>🎯 Deterministic Grounding:</strong> The chatbot is mathematically constrained to only cite facts from your approved knowledge files.
-                            </div>
-                            <div class="sec-item">
-                                <strong>🛡️ Automated PII Redaction:</strong> Personal identifiers, student/customer IDs, and sensitive tokens are masked before logs are archived.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ Section -->
-        <section id="faq" class="faq-section">
-            <div class="container faq-container">
-                <div class="section-title-wrap">
-                    <span class="section-eyebrow">Common Questions</span>
-                    <h2>Frequently Asked Questions</h2>
-                    <p>Everything you need to know about our custom AI chatbot services and platform capabilities.</p>
-                </div>
-
-                <div class="faq-accordion">
-                    <div class="faq-item active">
-                        <button type="button" class="faq-question">
-                            <span>How does Isomorphic eliminate AI hallucinations?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>We use deterministic Retrieval-Augmented Generation (RAG). The chatbot is locked to retrieve facts only from your indexed documentation and verified URLs, attaching exact source citations to every statement.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button type="button" class="faq-question">
-                            <span>How fast can our custom chatbot be deployed?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Most client instances are configured, tested, and live within 48 to 72 hours. Simply provide your website link or documents, and our engineering team handles the rest.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button type="button" class="faq-question">
-                            <span>Can we customize the chatbot branding, colors, and voice?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Yes. Primary colors, logos, starter quick-reply chips, speech-to-text dictation, text-to-speech audio, and session-end survey forms are fully customizable via your portal.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button type="button" class="faq-question">
-                            <span>Can the chatbot be tailored to our specific industry?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Yes. We deploy specialized assistants for universities, e-commerce stores, SaaS companies, healthcare clinics, and B2B enterprises—each calibrated with custom terminology and routing rules.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button type="button" class="faq-question">
-                            <span>How is our proprietary data secured and kept private?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Each organization receives dedicated vector isolation. Your data is encrypted at rest and in transit, never shared across tenants, and never used to train any third-party foundation model.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button type="button" class="faq-question">
-                            <span>Can the chatbot integrate with our existing CRM and helpdesk?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Yes. We support webhooks and native connectors to push leads, conversation transcripts, and CSAT survey responses directly into HubSpot, Salesforce, Zendesk, Slack, or your custom database.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Meet The Founders Section (Placed before Contact) -->
-        <section id="founders" class="founders-section">
-            <div class="container">
-                <div class="section-title-wrap">
-                    <span class="section-eyebrow">Leadership</span>
-                    <h2>Meet The Founders</h2>
-                    <p>The core leadership team behind Isomorphic.</p>
-                </div>
-
-                <div class="founders-grid">
-                    <!-- Founder 1: CEO -->
-                    <div class="founder-card">
-                        <div class="founder-avatar-wrap">
-                            <img src="assets/shubhang.jpeg" alt="Shubhang Sharma" class="founder-avatar-img" />
-                            <div class="dummy-avatar-bg" style="display: none;">
-                                <span class="founder-initials">SS</span>
-                            </div>
-                        </div>
-                        <h3 class="founder-name">Shubhang Sharma</h3>
-                        <span class="founder-role">CEO</span>
-                        <p class="founder-bio">Guiding enterprise vision, overall corporate strategy, and conversational AI solution delivery across industries.</p>
-                    </div>
-
-                    <!-- Founder 3: CPO -->
-                    <div class="founder-card">
-                        <div class="founder-avatar-wrap">
-                            <img src="assets/ankit.png" alt="Ankit Rathore" class="founder-avatar-img" />
-                            <div class="dummy-avatar-bg" style="display: none;">
-                                <span class="founder-initials">AR</span>
-                            </div>
-                        </div>
-                        <h3 class="founder-name">Ankit Rathore</h3>
-                        <span class="founder-role">CPO</span>
-                        <p class="founder-bio">Leading product management, user experience design, and conversational workflow innovation.</p>
-                    </div>
-
-                    <!-- Founder 4: COO -->
-                    <div class="founder-card">
-                        <div class="founder-avatar-wrap">
-                            <img src="assets/gaurav.jpeg" alt="Gaurav Sharma" class="founder-avatar-img" />
-                            <div class="dummy-avatar-bg" style="display: none;">
-                                <span class="founder-initials">GS</span>
-                            </div>
-                        </div>
-                        <h3 class="founder-name">Gaurav Sharma</h3>
-                        <span class="founder-role">COO</span>
-                        <p class="founder-bio">Overseeing corporate operations, legal frameworks, data compliance standards, and enterprise execution.</p>
-                    </div>
-
-                    <!-- Founder 5: CRO -->
-                    <div class="founder-card">
-                        <div class="founder-avatar-wrap">
-                            <img src="assets/kaushal.png" alt="Kaushal Tomar" class="founder-avatar-img" />
-                            <div class="dummy-avatar-bg" style="display: none;">
-                                <span class="founder-initials">KT</span>
-                            </div>
-                        </div>
-                        <h3 class="founder-name">Kaushal Tomar</h3>
-                        <span class="founder-role">CRO</span>
-                        <p class="founder-bio">Leading revenue operations, business development, strategic partnerships, and commercial client expansion.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact & Lead Capture Section -->
-        <section id="contact" class="contact-section">
-            <div class="container">
-                <div class="contact-card">
-                    <div class="contact-header">
-                        <span class="section-eyebrow" style="color: var(--color-accent-light);">Get In Touch</span>
-                        <h2>Ready to Launch Your Custom Chatbot?</h2>
-                        <p>Tell us about your project requirements. Our engineering team will prepare a personalized preview instance trained on your website data.</p>
-                    </div>
-
-                    <form id="contact-form" class="contact-form">
-                        <div class="form-row">
-                            <div class="form-field">
-                                <label for="c-name">Full Name</label>
-                                <input type="text" id="c-name" placeholder="Aarav Sharma" required autocomplete="name">
-                            </div>
-                            <div class="form-field">
-                                <label for="c-email">Work Email</label>
-                                <input type="email" id="c-email" placeholder="aarav.sharma@company.in" required autocomplete="email">
-                            </div>
-                        </div>
-
-                        <div class="form-field">
-                            <label for="c-website">Website URL or Documentation Link</label>
-                            <input type="url" id="c-website" placeholder="https://www.yourcompany.com" required autocomplete="url">
-                        </div>
-
-                        <div class="form-field">
-                            <label for="c-message">How can our AI chatbot help your business?</label>
-                            <textarea id="c-message" rows="3" placeholder="e.g. We want to automate customer support deflection for billing and product questions..." required></textarea>
-                        </div>
-
-                        <button type="submit" class="btn btn-secondary btn-full btn-lg">
-                            Request Custom Consultation &rarr;
-                        </button>
-                    </form>
-
-                    <div id="contact-success" class="contact-success-msg">
-                        <div class="success-check">✓</div>
-                        <h3>Thank You!</h3>
-                        <p>Your request has been received. Our team will review your website and contact you within 24 hours.</p>
-                        <p class="direct-mail">Direct inquiries: <a href="mailto:help@isomorphic.in" style="color:#FFFFFF; font-weight:600;">help@isomorphic.in</a></p>
+                    <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                        <a href="contact.html" class="btn btn-primary btn-lg">Book a call</a>
+                        <a href="mailto:help@isomorphic.in" class="btn btn-outline btn-lg">help@isomorphic.in</a>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Clean Footer -->
+    <!-- Footer -->
     <footer class="site-footer">
-        <div class="container footer-container">
-            <div class="footer-left">
-                <a href="#" class="logo" style="color:#FFFFFF;" aria-label="Isomorphic">
-                    <img src="assets/isomorphic-icon.png" alt="Isomorphic Emblem" class="site-logo-icon" width="22" height="22">
-                    <span style="color:#FFFFFF;">isomorphic<span class="dot-in">.in</span></span>
-                </a>
-                <p>Enterprise Conversational AI Systems &amp; Managed Platform.</p>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html">
+                        <img src="assets/isomorphic-logo.png" alt="Isomorphic" style="height: 25px; width: auto;">
+                    </a>
+                    <p class="footer-tagline">
+                        AI products and custom software engineering built to client specification.
+                    </p>
+                </div>
+
+                <div class="footer-cols">
+                    <div class="footer-col">
+                        <span class="footer-col-title">Products</span>
+                        <a href="platform.html" class="footer-link">IsoChat</a>
+                        <a href="index.html#tour" class="footer-link">IsoPortal</a>
+                        <a href="index.html#products" class="footer-link">Cloud Kitchen App</a>
+                        <a href="index.html#products" class="footer-link">Gym Management App</a>
+                    </div>
+
+                    <div class="footer-col">
+                        <span class="footer-col-title">Custom Builds</span>
+                        <a href="services.html#webapps" class="footer-link">Custom Web Apps</a>
+                        <a href="services.html#mobile" class="footer-link">Mobile Apps</a>
+                        <a href="services.html#websites" class="footer-link">Custom Websites</a>
+                        <a href="services.html#ai" class="footer-link">Applied AI Systems</a>
+                    </div>
+
+                    <div class="footer-col">
+                        <span class="footer-col-title">Solutions</span>
+                        <a href="solutions.html" class="footer-link">By Industry</a>
+                        <a href="services.html" class="footer-link">Services</a>
+                        <a href="security.html" class="footer-link">Security</a>
+                    </div>
+
+                    <div class="footer-col">
+                        <span class="footer-col-title">Company</span>
+                        <a href="about.html" class="footer-link">About &amp; Team</a>
+                        <a href="contact.html" class="footer-link">Contact Us</a>
+                        <a href="mailto:help@isomorphic.in" class="footer-link">help@isomorphic.in</a>
+                    </div>
+                </div>
             </div>
-            <div class="footer-right">
-                <a href="mailto:help@isomorphic.in">help@isomorphic.in</a>
-                <span>&copy; 2026 Isomorphic. All rights reserved.</span>
+
+            <div class="footer-bottom">
+                <div>&copy; 2026 Isomorphic (isomorphic.in). All rights reserved.</div>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/company/isomorphic-in" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="https://x.com/isomorphic_in?s=11" target="_blank" rel="noopener" aria-label="X">
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/isomorphic.in" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                </div>
             </div>
         </div>
     </footer>
 
-    <!-- High-Resolution Screenshot Lightbox Modal -->
-    <div id="screenshot-lightbox" class="screenshot-lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true">
-        <div class="lightbox-wrapper">
-            <div class="lightbox-header">
-                <span id="lightbox-title" class="lightbox-title">Isomorphic Administrative Portal</span>
-                <button type="button" class="lightbox-close-btn" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
-            </div>
-            <div class="lightbox-body">
-                <img id="lightbox-img" src="" alt="Enlarged Portal Screenshot" class="lightbox-image">
-            </div>
-        </div>
+    <div class="cookie-consent-bar" id="cookieConsentBar">
+        <div>We use essential cookies to keep Isomorphic fast and reliable.</div>
+        <button type="button" class="btn btn-outline btn-sm" id="cookieAcceptBtn">Accept</button>
     </div>
 
-    <script src="script.js?v=6.0"></script>
-
-    <!-- Self-Contained Resilient Tab Switcher & Lightbox -->
-    <script>
-    (function() {
-        function activateTab(tabId) {
-            if (!tabId) return;
-            var buttons = document.querySelectorAll('.showcase-tab-btn');
-            var panels = document.querySelectorAll('.showcase-tab-panel');
-
-            buttons.forEach(function(btn) {
-                var isMatch = btn.getAttribute('data-tab') === tabId;
-                if (isMatch) {
-                    btn.classList.add('active');
-                    btn.setAttribute('aria-selected', 'true');
-                } else {
-                    btn.classList.remove('active');
-                    btn.setAttribute('aria-selected', 'false');
-                }
-            });
-
-            panels.forEach(function(panel) {
-                var isMatch = panel.getAttribute('id') === tabId;
-                if (isMatch) {
-                    panel.classList.add('active');
-                    panel.style.setProperty('display', 'block', 'important');
-                } else {
-                    panel.classList.remove('active');
-                    panel.style.setProperty('display', 'none', 'important');
-                }
-            });
-        }
-
-        window.switchShowcaseTab = activateTab;
-
-        document.addEventListener('click', function(e) {
-            var btn = e.target.closest('.showcase-tab-btn');
-            if (btn) {
-                e.preventDefault();
-                var tabId = btn.getAttribute('data-tab');
-                if (tabId) {
-                    activateTab(tabId);
-                }
-            }
-        });
-    })();
-    </script>
-
-    <!-- Hosted Live Chatbot Widget Script -->
-    <script 
-        src="https://iso-chat.onrender.com/chatbot.js" 
-        data-tenant-id="onestop" 
-        data-bot-id="isobot">
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>

@@ -1,13 +1,12 @@
-# Isomorphic - Enterprise AI Chatbot Platform
+# Isomorphic: AI Products & Custom Software Engineering (`isomorphic.in`)
 
-Enterprise Conversational AI & Intelligent Chatbot Platform website (`isomorphic.in`).
+Isomorphic builds flagship AI products, led by **IsoChat**, alongside custom web applications, mobile apps, bespoke websites, and private AI systems tailored to client requirements.
 
-## Sections
-- **Hero & Trust Metrics**: High-accuracy custom AI chatbots trained on proprietary business data with private vector isolation.
-- **Administrative Portal & Chatbot Showcase**: Live telemetry, deflection trends, conversation audit archive, and embeddable chatbot widget.
-- **Full-Stack Capabilities**: Proprietary Ingestion & RAG, Voice & Web Widget Embed, Admin Portal & Telemetry, Strict Guardrails & Safety, Automated Continuous Sync, Lead Capture & CSAT Feedback.
-- **Industry Solutions**: Higher Education, E-Commerce & Retail, SaaS & Tech Platforms, Healthcare & Clinics, Finance & Compliance, B2B & Enterprise Services.
-- **Turnkey Deployment**: 4-step deployment pipeline from documentation to active assistant.
-- **Enterprise Security**: Isolated vector tenants, no public LLM training, deterministic citations, automated PII redaction.
-- **FAQ & Leadership**: Common enterprise questions and founder profiles.
-- **Consultation & Lead Capture**: Direct inquiry and demo request form.
+## Site Structure
+- `index.html`: Company overview, interactive Product & Build Showcase, custom engineering capabilities, IsoChat product tour, live runtime/architecture sandbox, delivery process, and FAQ.
+- `platform.html`: Deep-dive into **IsoChat** (enterprise RAG chatbot, voice agent, in-chat grievance ticketing, and multi-tenant admin portal).
+- `services.html`: Custom software engineering across web apps/SaaS, mobile apps, websites/storefronts, and applied AI systems.
+- `solutions.html`: Industry-specific solutions across Education, FinTech, E-Commerce, SaaS, Healthcare, and Logistics.
+- `security.html`: Tenant isolation, PII redaction, RBAC, encryption, and deployment governance.
+- `about.html`: Engineering principles and founding leadership team.
+- `contact.html`: Project scoping and IsoChat prototype intake.
