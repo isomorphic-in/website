@@ -3,11 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Custom Builds &amp; Engineering Services | Isomorphic</title>
-    <meta name="description" content="Custom software products and engineering by Isomorphic: Cloud Kitchen Management App, Gym Management App, Custom Websites, Web Apps, Mobile Apps, and Applied AI.">
+    <title>Product Services &amp; Live Operations | Isomorphic</title>
+    <meta name="description" content="Managed services for every Isomorphic product: IsoChat live operations and human agent handoff, IsoPortal tenant and ingestion management, and IsoKitchen launch and daily support.">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="shortcut icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script>(function(){try{var t=localStorage.getItem("isomorphic_theme");if(t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme:dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,74 +25,41 @@
             </a>
 
             <nav class="header-nav" aria-label="Main Navigation">
+                <a href="index.html" class="nav-link-direct">Home</a>
                 <div class="nav-item">
-                    <button type="button" class="nav-link-btn" aria-haspopup="true">
+                    <button type="button" class="nav-link-btn" aria-haspopup="true" aria-expanded="false">
                         <span>Products</span>
                         <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
                     </button>
                     <div class="nav-dropdown">
-                        <a href="platform.html" class="dropdown-link">
-                            <span class="dropdown-link-title">IsoChat</span>
-                            <span class="dropdown-link-desc">Grounded RAG chatbot &amp; voice assistant</span>
-                        </a>
-                        <a href="index.html#tour" class="dropdown-link">
-                            <span class="dropdown-link-title">IsoPortal</span>
-                            <span class="dropdown-link-desc">Multi-tenant admin, ingestion &amp; analytics console</span>
-                        </a>
+                        <div class="nav-dropdown-inner">
+                            <a href="cloud-kitchen.html" class="dropdown-link">
+                                <span class="dropdown-link-title">IsoKitchen <span class="dropdown-badge">Live</span></span>
+                                <span class="dropdown-link-desc">Cloud kitchen ordering website &amp; owner app</span>
+                            </a>
+                            <a href="platform.html" class="dropdown-link">
+                                <span class="dropdown-link-title">IsoChat</span>
+                                <span class="dropdown-link-desc">Grounded AI chatbot &amp; voice assistant</span>
+                            </a>
+                            <a href="portals.html" class="dropdown-link">
+                                <span class="dropdown-link-title">IsoPortal</span>
+                                <span class="dropdown-link-desc">Multi-tenant admin, ingestion &amp; analytics</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
 
-                <div class="nav-item">
-                    <button type="button" class="nav-link-btn" aria-haspopup="true">
-                        <span>Custom Builds</span>
-                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-                    </button>
-                    <div class="nav-dropdown">
-                        <a href="services.html#webapps" class="dropdown-link">
-                            <span class="dropdown-link-title">Custom Web Apps</span>
-                            <span class="dropdown-link-desc">Client portals, internal dashboards &amp; SaaS platforms</span>
-                        </a>
-                        <a href="services.html#mobile" class="dropdown-link">
-                            <span class="dropdown-link-title">Mobile Apps</span>
-                            <span class="dropdown-link-desc">iOS, Android &amp; offline-capable field apps</span>
-                        </a>
-                        <a href="services.html#websites" class="dropdown-link">
-                            <span class="dropdown-link-title">Custom Websites</span>
-                            <span class="dropdown-link-desc">Brand websites, storefronts &amp; institutional portals</span>
-                        </a>
-                        <a href="services.html#ai" class="dropdown-link">
-                            <span class="dropdown-link-title">Applied AI Systems</span>
-                            <span class="dropdown-link-desc">Private LLMs, OCR pipelines &amp; custom agents</span>
-                        </a>
-                    </div>
-                </div>
-
-                <a href="solutions.html" class="nav-link-direct">Solutions</a>
-
-                <div class="nav-item">
-                    <button type="button" class="nav-link-btn" aria-haspopup="true">
-                        <span>Company</span>
-                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-                    </button>
-                    <div class="nav-dropdown">
-                        <a href="about.html" class="dropdown-link">
-                            <span class="dropdown-link-title">About &amp; Leadership</span>
-                            <span class="dropdown-link-desc">Meet the founders and engineering team</span>
-                        </a>
-                        <a href="security.html" class="dropdown-link">
-                            <span class="dropdown-link-title">Security &amp; Governance</span>
-                            <span class="dropdown-link-desc">Tenant isolation, RBAC &amp; encryption</span>
-                        </a>
-                        <a href="contact.html" class="dropdown-link">
-                            <span class="dropdown-link-title">Contact</span>
-                            <span class="dropdown-link-desc">Scope a custom build or product demo</span>
-                        </a>
-                    </div>
-                </div>
+                <a href="services.html" class="nav-link-direct active">Services</a>
+                <a href="about.html" class="nav-link-direct">About</a>
+                <a href="contact.html" class="nav-link-direct">Contact</a>
             </nav>
 
             <div class="header-actions">
-                <a href="contact.html" class="btn btn-primary btn-sm">Book a call</a>
+                <button type="button" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                </button>
+                <a href="contact.html" class="btn btn-primary btn-sm">Talk to us</a>
                 <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation" aria-expanded="false">
                     <span class="hamburger-line"></span>
                     <span class="hamburger-line"></span>
@@ -98,112 +67,194 @@
                 </button>
             </div>
         </div>
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     </header>
 
-    <div class="mobile-drawer">
+    <div class="mobile-drawer" id="mobileDrawer">
         <a href="index.html" class="mobile-nav-link">Home</a>
-        <a href="index.html#products" class="mobile-nav-link">Products</a>
-        <a href="platform.html" class="mobile-nav-link">IsoChat &amp; IsoPortal</a>
-        <a href="services.html" class="mobile-nav-link active">Custom Software &amp; Services</a>
-        <a href="solutions.html" class="mobile-nav-link">Solutions</a>
-        <a href="security.html" class="mobile-nav-link">Security</a>
-        <a href="about.html" class="mobile-nav-link">About &amp; Team</a>
+        <a href="index.html#products" class="mobile-nav-link">All Products</a>
+        <a href="cloud-kitchen.html" class="mobile-nav-link">IsoKitchen</a>
+        <a href="platform.html" class="mobile-nav-link">IsoChat</a>
+        <a href="portals.html" class="mobile-nav-link">IsoPortal</a>
+        <a href="services.html" class="mobile-nav-link active">Services</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
         <a href="contact.html" class="mobile-nav-link">Contact</a>
-        <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px;">
-            <a href="contact.html" class="btn btn-primary btn-lg">Book a call</a>
-        </div>
     </div>
 
     <main>
         <section class="page-hero">
             <div class="container">
-                <div class="eyebrow eyebrow--light hero-animate">Custom Builds</div>
-                <h1 class="page-hero-title hero-animate">Custom apps, websites, web apps, and AI systems built to your exact spec.</h1>
+                <div class="eyebrow eyebrow--light hero-animate">
+                    <span class="status-dot status-dot--pulse" aria-hidden="true"></span>
+                    <span>Product Operations &amp; Services</span>
+                </div>
+                <h1 class="page-hero-title hero-animate">Live operations and human support for every product.</h1>
                 <p class="page-hero-desc hero-animate-delay-1">
-                    Beyond IsoChat and IsoPortal, Isomorphic partners with founders and enterprises to design, architect, and ship bespoke software across web, mobile, and cloud infrastructure.
+                    Every Isomorphic product comes with optional managed services, from live monitoring and human agent escalation to tenant setup, knowledge base maintenance, and daily operational support.
                 </p>
+                <div class="hero-actions hero-animate-delay-2">
+                    <a href="contact.html" class="btn btn-accent btn-lg">Discuss a service plan</a>
+                    <a href="index.html#products" class="btn btn-outline-light btn-lg">Explore products</a>
+                </div>
             </div>
         </section>
 
-        <section class="section section-white">
+        <!-- IsoChat Services -->
+        <section class="section section-white" id="isochat-services">
             <div class="container">
-                <div class="feature-split-row reveal" id="webapps">
-                    <div>
-                        <span class="product-tag">Custom Web Apps</span>
-                        <h2 class="section-heading" style="font-size: clamp(1.5rem, 2.2vw, 2rem);">Web Apps, SaaS &amp; Cloud Kitchen Management</h2>
-                        <p class="section-lead" style="font-size: 15.5px;">
-                            End-to-end engineering for multi-tenant SaaS products, B2B client portals, and vertical platforms like our <strong>Cloud Kitchen Management App</strong> (KDS, aggregator order sync, recipe inventory, and outlet P&amp;L).
+                <div class="split-ledger">
+                    <div class="split-sticky reveal">
+                        <span class="product-tag">IsoChat</span>
+                        <h2 class="section-heading">IsoChat live operations &amp; human agents</h2>
+                        <p class="section-lead">
+                            Run your AI chat and voice assistant smoothly with our operations team watching quality, accuracy, and live handoffs.
                         </p>
-                        <div style="margin-top: 20px;">
-                            <a href="cloud-kitchen.html" class="btn btn-outline btn-sm">View Cloud Kitchen App →</a>
+                        <div style="margin-top: 22px;">
+                            <a href="platform.html" class="btn btn-outline btn-sm">View IsoChat product</a>
                         </div>
                     </div>
-                    <div>
-                        <img src="assets/app-cloud-kitchen.png" alt="Cloud Kitchen Management App Screenshot">
-                    </div>
-                </div>
 
-                <div class="feature-split-row reveal" id="mobile">
-                    <div>
-                        <span class="product-tag">Mobile Apps</span>
-                        <h2 class="section-heading" style="font-size: clamp(1.5rem, 2.2vw, 2rem);">iOS, Android &amp; Gym Management Apps</h2>
-                        <p class="section-lead" style="font-size: 15.5px;">
-                            Consumer apps, companion apps, and vertical mobile products like our <strong>Gym &amp; Fitness Management App</strong> (QR turnstile check-in, class &amp; trainer booking, workout tracking, and recurring billing).
-                        </p>
-                        <div style="margin-top: 20px;">
-                            <a href="gym-management.html" class="btn btn-outline btn-sm">View Gym Management App →</a>
+                    <div class="ledger-list reveal">
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Live operation &amp; monitoring</h3>
+                                <p>Daily health checks across response latency, fallback rates, voice uptime, and user satisfaction so issues are fixed before customers notice.</p>
+                            </div>
+                            <span class="ledger-meta">24/7 watch</span>
                         </div>
-                    </div>
-                    <div>
-                        <img src="assets/app-gym-management.png" alt="Gym Management App Screenshot">
-                    </div>
-                </div>
-
-                <div class="feature-split-row reveal" id="websites">
-                    <div>
-                        <span class="product-tag">Custom Websites</span>
-                        <h2 class="section-heading" style="font-size: clamp(1.5rem, 2.2vw, 2rem);">Custom Websites &amp; D2C Storefronts</h2>
-                        <p class="section-lead" style="font-size: 15.5px;">
-                            Hand-coded marketing websites, institutional portals, and <strong>Bespoke D2C Storefronts</strong> designed from scratch with headless CMS workflows and custom checkout experiences.
-                        </p>
-                        <div style="margin-top: 20px;">
-                            <a href="websites.html" class="btn btn-outline btn-sm">View Custom Websites →</a>
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Human agent desk &amp; escalation</h3>
+                                <p>Trained human agents step into complex or sensitive conversations flagged by IsoChat, closing grievances quickly and empathetically.</p>
+                            </div>
+                            <span class="ledger-meta">Human-in-loop</span>
                         </div>
-                    </div>
-                    <div>
-                        <img src="assets/app-d2c-storefront.png" alt="Bespoke D2C Storefront Screenshot">
-                    </div>
-                </div>
-
-                <div class="feature-split-row reveal" id="ai">
-                    <div>
-                        <span class="product-tag">Applied AI Systems</span>
-                        <h2 class="section-heading" style="font-size: clamp(1.5rem, 2.2vw, 2rem);">Private Document OCR, RAG &amp; Automation</h2>
-                        <p class="section-lead" style="font-size: 15.5px;">
-                            Custom <strong>Private Document OCR &amp; Copilot</strong> pipelines for invoice/KYC extraction, internal knowledge search, automated triage agents, and private LLM deployments.
-                        </p>
-                        <div style="margin-top: 20px;">
-                            <a href="document-ai.html" class="btn btn-outline btn-sm">View Document AI →</a>
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Prompt &amp; citation tuning</h3>
+                                <p>We review thumbs-down responses and unanswered queries weekly to tighten guardrails, refine tone, and improve citation accuracy.</p>
+                            </div>
+                            <span class="ledger-meta">Weekly QA</span>
                         </div>
-                    </div>
-                    <div>
-                        <img src="assets/app-doc-ocr.png" alt="Private Document OCR Copilot Screenshot">
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Channel &amp; widget setup</h3>
+                                <p>Hands-on embedding for websites, mobile apps, and custom brand styling matched to your typography and colors.</p>
+                            </div>
+                            <span class="ledger-meta">Onboarding</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="section-soft" style="padding-block: 64px;">
+        <!-- IsoPortal Services -->
+        <section class="section section-soft" id="isoportal-services">
+            <div class="container">
+                <div class="split-ledger">
+                    <div class="split-sticky reveal">
+                        <span class="product-tag">IsoPortal</span>
+                        <h2 class="section-heading">IsoPortal administration &amp; governance</h2>
+                        <p class="section-lead">
+                            Let us handle multi-tenant setup, document ingestion, access permissions, and regular analytics reviews inside your portal.
+                        </p>
+                        <div style="margin-top: 22px;">
+                            <a href="portals.html" class="btn btn-outline btn-sm">View IsoPortal product</a>
+                        </div>
+                    </div>
+
+                    <div class="ledger-list reveal">
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Tenant &amp; workspace onboarding</h3>
+                                <p>Provision isolated client workspaces, configure custom chatbots, and invite team members with the right RBAC permissions.</p>
+                            </div>
+                            <span class="ledger-meta">Multi-tenant</span>
+                        </div>
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Managed ingestion pipelines</h3>
+                                <p>We upload, clean, chunk, and re-index PDFs, policy docs, and website URLs whenever your knowledge base changes.</p>
+                            </div>
+                            <span class="ledger-meta">Knowledge ops</span>
+                        </div>
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Ticket &amp; grievance triage</h3>
+                                <p>Review escalated tickets inside IsoPortal, route them to the right internal owner, and track resolution times.</p>
+                            </div>
+                            <span class="ledger-meta">Escalation ops</span>
+                        </div>
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Analytics &amp; SLA reporting</h3>
+                                <p>Monthly summaries covering session volume, top query intents, CSAT, token consumption, and recommended improvements.</p>
+                            </div>
+                            <span class="ledger-meta">Monthly report</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- IsoKitchen Services -->
+        <section class="section section-white" id="isokitchen-services">
+            <div class="container">
+                <div class="split-ledger">
+                    <div class="split-sticky reveal">
+                        <span class="product-tag">IsoKitchen</span>
+                        <h2 class="section-heading">IsoKitchen launch &amp; daily support</h2>
+                        <p class="section-lead">
+                            We configure your branded ordering website and owner app and stay on call to keep orders, menus, and finances running cleanly.
+                        </p>
+                        <div style="margin-top: 22px;">
+                            <a href="cloud-kitchen.html" class="btn btn-outline btn-sm">View IsoKitchen product</a>
+                        </div>
+                    </div>
+
+                    <div class="ledger-list reveal">
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Branded storefront setup</h3>
+                                <p>Custom domain, brand colors, menu categories, dish photos, Google login setup, and OpenStreetMap delivery zone configuration.</p>
+                            </div>
+                            <span class="ledger-meta">Go-live setup</span>
+                        </div>
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Menu, stock &amp; schedule management</h3>
+                                <p>Ongoing updates to prices, seasonal dishes, low-stock thresholds, auto-expense links, and operating hours.</p>
+                            </div>
+                            <span class="ledger-meta">Catalog ops</span>
+                        </div>
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Live order-flow support</h3>
+                                <p>Rapid support during peak kitchen hours if an order status, rider contact, or customer address needs attention.</p>
+                            </div>
+                            <span class="ledger-meta">Live support</span>
+                        </div>
+                        <div class="ledger-row">
+                            <div>
+                                <h3>Owner &amp; staff onboarding</h3>
+                                <p>Short hands-on walkthroughs for kitchen owners covering orders, inventory logging, cashbook entries, loans, and profit reports.</p>
+                            </div>
+                            <span class="ledger-meta">Training</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section section-soft">
             <div class="container">
                 <div class="closing-cta reveal">
                     <div>
-                        <h2 class="section-heading">Tell us what you are building.</h2>
-                        <p class="section-lead" style="margin-top: 8px;">Share your requirements and our engineering leads will respond with an architecture plan and timeline.</p>
+                        <h2 class="section-heading">Need live operations for your deployment?</h2>
+                        <p class="section-lead">Tell us which Isomorphic product you use and the support coverage you need.</p>
                     </div>
-                    <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-                        <a href="contact.html" class="btn btn-primary btn-lg">Scope your project</a>
-                        <a href="platform.html" class="btn btn-outline btn-lg">See IsoChat &amp; IsoPortal</a>
-                    </div>
+                    <a href="contact.html" class="btn btn-accent btn-lg">Talk to our team</a>
                 </div>
             </div>
         </section>
@@ -214,62 +265,53 @@
             <div class="footer-grid">
                 <div>
                     <a href="index.html">
-                        <img src="assets/isomorphic-logo.png" alt="Isomorphic" style="height: 25px; width: auto;">
+                        <img src="assets/isomorphic-logo.png" alt="Isomorphic" style="height: 24px; width: auto;">
                     </a>
-                    <p class="footer-tagline">
-                        AI products and custom software engineering built to client specification.
-                    </p>
+                    <p class="footer-tagline">Real software products and managed live operations built to run every day.</p>
                 </div>
-
                 <div class="footer-cols">
                     <div class="footer-col">
                         <span class="footer-col-title">Products</span>
+                        <a href="cloud-kitchen.html" class="footer-link">IsoKitchen</a>
                         <a href="platform.html" class="footer-link">IsoChat</a>
-                        <a href="index.html#tour" class="footer-link">IsoPortal</a>
-                        <a href="index.html#products" class="footer-link">Cloud Kitchen App</a>
-                        <a href="index.html#products" class="footer-link">Gym Management App</a>
+                        <a href="portals.html" class="footer-link">IsoPortal</a>
                     </div>
-
                     <div class="footer-col">
-                        <span class="footer-col-title">Custom Builds</span>
-                        <a href="services.html#webapps" class="footer-link">Custom Web Apps</a>
-                        <a href="services.html#mobile" class="footer-link">Mobile Apps</a>
-                        <a href="services.html#websites" class="footer-link">Custom Websites</a>
-                        <a href="services.html#ai" class="footer-link">Applied AI Systems</a>
+                        <span class="footer-col-title">Services</span>
+                        <a href="services.html#isochat-services" class="footer-link">IsoChat Operations</a>
+                        <a href="services.html#isoportal-services" class="footer-link">IsoPortal Management</a>
+                        <a href="services.html#isokitchen-services" class="footer-link">IsoKitchen Support</a>
                     </div>
-
-                    <div class="footer-col">
-                        <span class="footer-col-title">Solutions</span>
-                        <a href="solutions.html" class="footer-link">By Industry</a>
-                        <a href="services.html" class="footer-link">Services</a>
-                        <a href="security.html" class="footer-link">Security</a>
-                    </div>
-
                     <div class="footer-col">
                         <span class="footer-col-title">Company</span>
-                        <a href="about.html" class="footer-link">About &amp; Team</a>
-                        <a href="contact.html" class="footer-link">Contact Us</a>
-                        <a href="mailto:help@isomorphic.in" class="footer-link">help@isomorphic.in</a>
+                        <a href="about.html" class="footer-link">About &amp; Founders</a>
+                        <a href="security.html" class="footer-link">Security</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <span class="footer-col-title">Legal &amp; Meta</span>
+                        <a href="privacy.html" class="footer-link">Privacy &amp; Cookies</a>
+                        <a href="sitemap.xml" class="footer-link">Sitemap</a>
+                        <button type="button" class="footer-link" id="openCookiePrefs" style="background:none;border:none;text-align:left;cursor:pointer;padding:0;font:inherit;color:var(--ink-muted);">Cookie settings</button>
                     </div>
                 </div>
             </div>
-
             <div class="footer-bottom">
                 <div>&copy; 2026 Isomorphic (isomorphic.in). All rights reserved.</div>
-                <div class="footer-socials">
-                    <a href="https://www.linkedin.com/company/isomorphic-in" target="_blank" rel="noopener" aria-label="LinkedIn">
-                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                    </a>
-                    <a href="https://x.com/isomorphic_in?s=11" target="_blank" rel="noopener" aria-label="X">
-                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                    </a>
-                    <a href="https://www.instagram.com/isomorphic.in" target="_blank" rel="noopener" aria-label="Instagram">
-                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                    </a>
-                </div>
             </div>
         </div>
     </footer>
+
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie preferences">
+        <div class="cookie-banner-title">Cookie preferences</div>
+        <p class="cookie-banner-text">
+            We use essential cookies to keep this site working smoothly and optional analytics cookies to improve our products. Read our <a href="privacy.html">Privacy &amp; Cookie Policy</a>.
+        </p>
+        <div class="cookie-banner-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="cookieAcceptAll">Accept all</button>
+            <button type="button" class="btn btn-outline btn-sm" id="cookieEssentialOnly">Essential only</button>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>

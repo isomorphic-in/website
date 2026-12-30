@@ -8,6 +8,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="shortcut icon" href="favicon.ico">
+    <script>(function(){try{var t=localStorage.getItem("isomorphic_theme");if(t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme:dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,74 +24,41 @@
             </a>
 
             <nav class="header-nav" aria-label="Main Navigation">
+                <a href="index.html" class="nav-link-direct">Home</a>
                 <div class="nav-item">
-                    <button type="button" class="nav-link-btn" aria-haspopup="true">
+                    <button type="button" class="nav-link-btn" aria-haspopup="true" aria-expanded="false">
                         <span>Products</span>
                         <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
                     </button>
                     <div class="nav-dropdown">
-                        <a href="platform.html" class="dropdown-link">
-                            <span class="dropdown-link-title">IsoChat</span>
-                            <span class="dropdown-link-desc">Grounded RAG chatbot &amp; voice assistant</span>
-                        </a>
-                        <a href="index.html#tour" class="dropdown-link">
-                            <span class="dropdown-link-title">IsoPortal</span>
-                            <span class="dropdown-link-desc">Multi-tenant admin, ingestion &amp; analytics console</span>
-                        </a>
+                        <div class="nav-dropdown-inner">
+                            <a href="cloud-kitchen.html" class="dropdown-link">
+                                <span class="dropdown-link-title">IsoKitchen <span class="dropdown-badge">Live</span></span>
+                                <span class="dropdown-link-desc">Cloud kitchen ordering website &amp; owner app</span>
+                            </a>
+                            <a href="platform.html" class="dropdown-link">
+                                <span class="dropdown-link-title">IsoChat</span>
+                                <span class="dropdown-link-desc">Grounded AI chatbot &amp; voice assistant</span>
+                            </a>
+                            <a href="portals.html" class="dropdown-link">
+                                <span class="dropdown-link-title">IsoPortal</span>
+                                <span class="dropdown-link-desc">Multi-tenant admin, ingestion &amp; analytics</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
 
-                <div class="nav-item">
-                    <button type="button" class="nav-link-btn" aria-haspopup="true">
-                        <span>Custom Builds</span>
-                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-                    </button>
-                    <div class="nav-dropdown">
-                        <a href="services.html#webapps" class="dropdown-link">
-                            <span class="dropdown-link-title">Custom Web Apps</span>
-                            <span class="dropdown-link-desc">Client portals, internal dashboards &amp; SaaS platforms</span>
-                        </a>
-                        <a href="services.html#mobile" class="dropdown-link">
-                            <span class="dropdown-link-title">Mobile Apps</span>
-                            <span class="dropdown-link-desc">iOS, Android &amp; offline-capable field apps</span>
-                        </a>
-                        <a href="services.html#websites" class="dropdown-link">
-                            <span class="dropdown-link-title">Custom Websites</span>
-                            <span class="dropdown-link-desc">Brand websites, storefronts &amp; institutional portals</span>
-                        </a>
-                        <a href="services.html#ai" class="dropdown-link">
-                            <span class="dropdown-link-title">Applied AI Systems</span>
-                            <span class="dropdown-link-desc">Private LLMs, OCR pipelines &amp; custom agents</span>
-                        </a>
-                    </div>
-                </div>
-
-                <a href="solutions.html" class="nav-link-direct">Solutions</a>
-
-                <div class="nav-item">
-                    <button type="button" class="nav-link-btn" aria-haspopup="true">
-                        <span>Company</span>
-                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-                    </button>
-                    <div class="nav-dropdown">
-                        <a href="about.html" class="dropdown-link">
-                            <span class="dropdown-link-title">About &amp; Leadership</span>
-                            <span class="dropdown-link-desc">Meet the founders and engineering team</span>
-                        </a>
-                        <a href="security.html" class="dropdown-link">
-                            <span class="dropdown-link-title">Security &amp; Governance</span>
-                            <span class="dropdown-link-desc">Tenant isolation, RBAC &amp; encryption</span>
-                        </a>
-                        <a href="contact.html" class="dropdown-link">
-                            <span class="dropdown-link-title">Contact</span>
-                            <span class="dropdown-link-desc">Scope a custom build or product demo</span>
-                        </a>
-                    </div>
-                </div>
+                <a href="services.html" class="nav-link-direct">Services</a>
+                <a href="about.html" class="nav-link-direct">About</a>
+                <a href="contact.html" class="nav-link-direct">Contact</a>
             </nav>
 
             <div class="header-actions">
-                <a href="contact.html" class="btn btn-primary btn-sm">Book a call</a>
+                <button type="button" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                </button>
+                <a href="contact.html" class="btn btn-primary btn-sm">Talk to us</a>
                 <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation" aria-expanded="false">
                     <span class="hamburger-line"></span>
                     <span class="hamburger-line"></span>
@@ -98,6 +66,7 @@
                 </button>
             </div>
         </div>
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     </header>
 
     <div class="mobile-drawer">
@@ -110,7 +79,7 @@
         <a href="about.html" class="mobile-nav-link active">About &amp; Team</a>
         <a href="contact.html" class="mobile-nav-link">Contact</a>
         <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px;">
-            <a href="contact.html" class="btn btn-primary btn-lg">Book a call</a>
+            <a href="contact.html" class="btn btn-primary btn-lg">Talk to us</a>
         </div>
     </div>
 
@@ -142,10 +111,10 @@
 
         <section class="section section-white">
             <div class="container">
-                <div class="reveal">
+                <div class="reveal" style="text-align: center;">
                     <div class="eyebrow">Leadership</div>
-                    <h2 class="section-heading">Founding Leadership</h2>
-                    <p class="section-lead">
+                    <h2 class="section-heading section-heading--center">Founding Leadership</h2>
+                    <p class="section-lead section-lead--center">
                         Product builders, systems architects, and operators shipping software and AI products.
                     </p>
                 </div>
@@ -156,6 +125,14 @@
                         <div class="founder-name">Shubhang Sharma</div>
                         <div class="founder-role">Chief Executive Officer</div>
                         <p class="founder-bio">Guiding product vision, strategic partnerships, and execution across custom software and AI product initiatives.</p>
+                        <div class="founder-socials">
+                            <a href="https://www.linkedin.com/in/shubhang-sharma-21b34b152/" target="_blank" rel="noopener" class="founder-social-btn" aria-label="Shubhang Sharma on LinkedIn" title="LinkedIn">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            </a>
+                            <a href="mailto:shubhangsharma.372@gmail.com" class="founder-social-btn" aria-label="Email Shubhang Sharma" title="shubhangsharma.372@gmail.com">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </a>
+                        </div>
                     </div>
 
                     <div class="founder-item reveal">
@@ -163,6 +140,14 @@
                         <div class="founder-name">Shivam Jadon</div>
                         <div class="founder-role">Chief Technology Officer</div>
                         <p class="founder-bio">Leading technical architecture, AI systems engineering, cloud infrastructure, and scalable platform reliability across products.</p>
+                        <div class="founder-socials">
+                            <a href="https://www.linkedin.com/in/shivam-j-05474a459" target="_blank" rel="noopener" class="founder-social-btn" aria-label="Shivam Jadon on LinkedIn" title="LinkedIn">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            </a>
+                            <a href="mailto:shivmjadon@gmail.com" class="founder-social-btn" aria-label="Email Shivam Jadon" title="shivmjadon@gmail.com">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </a>
+                        </div>
                     </div>
 
                     <div class="founder-item reveal">
@@ -170,20 +155,11 @@
                         <div class="founder-name">Ankit Rathore</div>
                         <div class="founder-role">Chief Product Officer</div>
                         <p class="founder-bio">Directing product architecture, UI/UX craft, IsoChat &amp; IsoPortal telemetry design, and end-to-end client software experiences.</p>
-                    </div>
-
-                    <div class="founder-item reveal">
-                        <img src="assets/gaurav.jpeg" alt="Gaurav Sharma">
-                        <div class="founder-name">Gaurav Sharma</div>
-                        <div class="founder-role">Chief Operating Officer</div>
-                        <p class="founder-bio">Overseeing delivery operations, security governance, compliance frameworks, and multi-client engineering execution.</p>
-                    </div>
-
-                    <div class="founder-item reveal">
-                        <img src="assets/kaushal.png" alt="Kaushal Tomar">
-                        <div class="founder-name">Kaushal Tomar</div>
-                        <div class="founder-role">Chief Revenue Officer</div>
-                        <p class="founder-bio">Leading client partnerships, enterprise go-to-market, commercial expansion, and long-term account success.</p>
+                        <div class="founder-socials">
+                            <a href="mailto:ankitrathore01@yahoo.com" class="founder-social-btn" aria-label="Email Ankit Rathore" title="ankitrathore01@yahoo.com">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -263,6 +239,17 @@
             </div>
         </div>
     </footer>
+
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie preferences">
+        <div class="cookie-banner-title">Cookie preferences</div>
+        <p class="cookie-banner-text">
+            We use essential cookies to keep this site working smoothly and optional analytics cookies to improve our products. Read our <a href="privacy.html">Privacy &amp; Cookie Policy</a>.
+        </p>
+        <div class="cookie-banner-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="cookieAcceptAll">Accept all</button>
+            <button type="button" class="btn btn-outline btn-sm" id="cookieEssentialOnly">Essential only</button>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
