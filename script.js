@@ -264,7 +264,9 @@ document.addEventListener('DOMContentLoaded', () => {
       ? '.ck-card-media[data-lightbox-src]'
       : trigger.classList.contains('pharmacy-shot')
         ? '.pharmacy-shot[data-lightbox-src]'
-        : null;
+        : trigger.classList.contains('owner-web-shot')
+          ? '.owner-web-shot[data-lightbox-src]'
+          : null;
     if (gallerySelector) {
       const allTriggers = Array.from(document.querySelectorAll(gallerySelector));
       if (allTriggers.length > 1) {
