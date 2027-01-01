@@ -127,42 +127,8 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', syncScrollUI, { passive: true });
 
   /* -------------------------------------------------------------------------
-     3. LOGO EYE TRACKING
+     3. LOGO EYES (Animated automatically via CSS keyframes, no mouse tracking)
      ------------------------------------------------------------------------- */
-  const headerBrand = document.querySelector('.header-brand');
-  const headerPupilLeft = document.getElementById('headerPupilLeft');
-  const headerPupilRight = document.getElementById('headerPupilRight');
-
-  if (!prefersReducedMotion && headerBrand && headerPupilLeft && headerPupilRight) {
-    let ticking = false;
-    const updateHeaderPupils = (clientX, clientY) => {
-      const rect = headerBrand.getBoundingClientRect();
-      if (!rect.width || !rect.height) return;
-
-      const centerX = rect.left + rect.width * 0.34;
-      const centerY = rect.top + rect.height * 0.5;
-      const dx = clientX - centerX;
-      const dy = clientY - centerY;
-      const dist = Math.hypot(dx, dy) || 1;
-      const strength = Math.min(dist / 260, 1);
-
-      const tx = (dx / dist) * 2.2 * strength;
-      const ty = (dy / dist) * 2.2 * strength;
-
-      headerPupilLeft.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0)`;
-      headerPupilRight.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0)`;
-    };
-
-    window.addEventListener('mousemove', (e) => {
-      if (!ticking) {
-        window.requestAnimationFrame(() => {
-          updateHeaderPupils(e.clientX, e.clientY);
-          ticking = false;
-        });
-        ticking = true;
-      }
-    }, { passive: true });
-  }
 
   /* -------------------------------------------------------------------------
      4. NAVIGATION DROPDOWNS & MOBILE DRAWER
@@ -294,16 +260,23 @@ document.addEventListener('DOMContentLoaded', () => {
     const trigger = e.target.closest('[data-lightbox-src]');
     if (!trigger) return;
     e.preventDefault();
-    const allTriggers = Array.from(document.querySelectorAll('.ck-card-media[data-lightbox-src]'));
-    if (allTriggers.length > 1 && trigger.classList.contains('ck-card-media')) {
-      const list = allTriggers.map((el) => ({
-        src: el.dataset.lightboxSrc,
-        caption: el.dataset.lightboxCaption || ''
-      }));
-      openLightbox(trigger.dataset.lightboxSrc, trigger.dataset.lightboxCaption || '', list, allTriggers.indexOf(trigger));
-    } else {
-      openLightbox(trigger.dataset.lightboxSrc, trigger.dataset.lightboxCaption || '');
+    const gallerySelector = trigger.classList.contains('ck-card-media')
+      ? '.ck-card-media[data-lightbox-src]'
+      : trigger.classList.contains('pharmacy-shot')
+        ? '.pharmacy-shot[data-lightbox-src]'
+        : null;
+    if (gallerySelector) {
+      const allTriggers = Array.from(document.querySelectorAll(gallerySelector));
+      if (allTriggers.length > 1) {
+        const list = allTriggers.map((el) => ({
+          src: el.dataset.lightboxSrc,
+          caption: el.dataset.lightboxCaption || ''
+        }));
+        openLightbox(trigger.dataset.lightboxSrc, trigger.dataset.lightboxCaption || '', list, allTriggers.indexOf(trigger));
+        return;
+      }
     }
+    openLightbox(trigger.dataset.lightboxSrc, trigger.dataset.lightboxCaption || '');
   });
 
   /* -------------------------------------------------------------------------
@@ -359,7 +332,43 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* -------------------------------------------------------------------------
-     8. CONTACT FORM HANDLER
+     8. HERO PRODUCT STAGE TABS
+     ------------------------------------------------------------------------- */
+  const stageTabs = document.querySelectorAll('[data-stage-tab]');
+  const stagePanels = document.querySelectorAll('[data-stage-panel]');
+  const stageLink = document.getElementById('heroStageLink');
+  const stageLinkLabel = document.getElementById('heroStageLinkLabel');
+  if (stageTabs.length && stagePanels.length) {
+    stageTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-stage-tab');
+        const url = tab.getAttribute('data-stage-url');
+        const label = tab.getAttribute('data-stage-label');
+        stageTabs.forEach((t) => {
+          const active = t === tab;
+          t.classList.toggle('is-active', active);
+          t.setAttribute('aria-selected', String(active));
+        });
+        stagePanels.forEach((p) => {
+          p.classList.toggle('is-active', p.getAttribute('data-stage-panel') === target);
+        });
+        if (stageLink && url && label) {
+          stageLink.setAttribute('href', url);
+          if (url.startsWith('http')) {
+            stageLink.setAttribute('target', '_blank');
+            stageLink.setAttribute('rel', 'noopener');
+          } else {
+            stageLink.removeAttribute('target');
+            stageLink.removeAttribute('rel');
+          }
+          if (stageLinkLabel) stageLinkLabel.textContent = label;
+        }
+      });
+    });
+  }
+
+  /* -------------------------------------------------------------------------
+     9. CONTACT FORM HANDLER
      ------------------------------------------------------------------------- */
   const form = document.getElementById('project-intake-form');
   const successBox = document.getElementById('form-success-box');

@@ -3,8 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Isomorphic: Software Products &amp; Managed Operations</title>
-    <meta name="description" content="Isomorphic builds production software products including IsoKitchen, IsoChat, and IsoPortal, backed by live operations and human agent support.">
+    <title>Isomorphic: Software Products &amp; Engineering</title>
+    <meta name="description" content="Isomorphic designs, builds, and operates production software products (IsoKitchen, IsoChat, IsoPortal, and IsoPharmacy) alongside custom web applications, SaaS platforms, and AI systems.">
+    <meta property="og:title" content="Isomorphic: Software Products &amp; Engineering">
+    <meta property="og:description" content="Software built for the way businesses work. Explore IsoKitchen, IsoChat, IsoPortal, and IsoPharmacy.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://isomorphic.in/">
+    <meta property="og:image" content="https://isomorphic.in/assets/portal-screenshot.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Isomorphic: Software Products &amp; Engineering">
+    <meta name="twitter:description" content="Software built for the way businesses work.">
     <link rel="canonical" href="https://isomorphic.in/">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
@@ -33,26 +41,29 @@
                 <div class="nav-item">
                     <button type="button" class="nav-link-btn" aria-haspopup="true" aria-expanded="false">
                         <span>Products</span>
-                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
                     </button>
                     <div class="nav-dropdown">
-                        <div class="nav-dropdown-inner">
+                        <div class="nav-dropdown-inner nav-dropdown-inner--mega">
                             <a href="cloud-kitchen.html" class="dropdown-link">
                                 <span class="dropdown-link-title">IsoKitchen <span class="dropdown-badge">Live</span></span>
                                 <span class="dropdown-link-desc">Cloud kitchen ordering website &amp; owner app</span>
                             </a>
                             <a href="platform.html" class="dropdown-link">
                                 <span class="dropdown-link-title">IsoChat</span>
-                                <span class="dropdown-link-desc">Grounded AI chatbot &amp; voice assistant</span>
+                                <span class="dropdown-link-desc">AI customer assistant with grounded citations</span>
                             </a>
                             <a href="portals.html" class="dropdown-link">
                                 <span class="dropdown-link-title">IsoPortal</span>
                                 <span class="dropdown-link-desc">Multi-tenant admin, ingestion &amp; analytics</span>
                             </a>
+                            <a href="https://pharmacy.isomorphic.in/" target="_blank" rel="noopener" class="dropdown-link">
+                                <span class="dropdown-link-title">IsoPharmacy <span class="dropdown-badge">New</span></span>
+                                <span class="dropdown-link-desc">Pharmacy website &amp; stock publishing platform</span>
+                            </a>
                         </div>
                     </div>
                 </div>
-
                 <a href="services.html" class="nav-link-direct">Services</a>
                 <a href="about.html" class="nav-link-direct">About</a>
                 <a href="contact.html" class="nav-link-direct">Contact</a>
@@ -60,10 +71,10 @@
 
             <div class="header-actions">
                 <button type="button" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
-                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
                 </button>
-                <a href="contact.html" class="btn btn-primary btn-sm">Talk to us</a>
+                <a href="contact.html" class="btn btn-primary btn-sm">Let's Talk</a>
                 <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation" aria-expanded="false">
                     <span class="hamburger-line"></span>
                     <span class="hamburger-line"></span>
@@ -71,168 +82,301 @@
                 </button>
             </div>
         </div>
-        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     </header>
 
-    <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
         <a href="index.html" class="mobile-nav-link active">Home</a>
+        <div class="mobile-nav-group-label">Products</div>
         <a href="cloud-kitchen.html" class="mobile-nav-link">IsoKitchen</a>
         <a href="platform.html" class="mobile-nav-link">IsoChat</a>
         <a href="portals.html" class="mobile-nav-link">IsoPortal</a>
+        <a href="https://pharmacy.isomorphic.in/" target="_blank" rel="noopener" class="mobile-nav-link">IsoPharmacy</a>
+        <div class="mobile-nav-group-label">Company</div>
         <a href="services.html" class="mobile-nav-link">Services</a>
         <a href="about.html" class="mobile-nav-link">About</a>
         <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <div style="margin-top: 16px;">
+            <a href="contact.html" class="btn btn-primary btn-lg" style="width: 100%;">Let's Talk</a>
+        </div>
     </div>
 
     <main>
-        <!-- Calm, Spacious Hero -->
-        <section class="hero-clean">
+        <!-- HERO SECTION -->
+        <section class="hero">
             <div class="container">
-                <div class="hero-clean-inner">
-                    <h1 class="hero-in hero-in-1">Clean software built to run real businesses.</h1>
-                    <p class="hero-clean-desc hero-in hero-in-2">
-                        Isomorphic builds production products (IsoKitchen, IsoChat, and IsoPortal) and supports every deployment with live operations and human agents.
+                <div class="hero-copy">
+                    <a href="https://pharmacy.isomorphic.in/" target="_blank" rel="noopener" class="hero-announcement">
+                        <span class="hero-announcement-tag">New</span>
+                        <span>IsoPharmacy for retail &amp; hospital pharmacies</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </a>
+                    <h1 class="hero-title">Software built for the way businesses work.</h1>
+                    <p class="hero-desc">
+                        We design, build and operate digital products that help businesses work smarter, serve customers better and grow with confidence.
                     </p>
-                    <div class="hero-clean-actions hero-in hero-in-3">
-                        <a href="#products" class="btn btn-gold btn-lg">Explore products</a>
-                        <a href="services.html" class="btn btn-outline btn-lg">See services</a>
+                    <div class="hero-cta-row">
+                        <a href="#products" class="btn btn-primary btn-lg">Explore Our Products</a>
+                        <a href="contact.html" class="btn btn-outline btn-lg">Discuss Your Project</a>
+                    </div>
+                </div>
+
+                <!-- Interactive Real Product Interface Showcase -->
+                <div class="hero-stage" role="region" aria-label="Product interface previews">
+                    <div class="hero-stage-bar">
+                        <div class="hero-stage-tabs" role="tablist" aria-label="Select product preview">
+                            <button type="button" class="hero-stage-tab is-active" role="tab" aria-selected="true" data-stage-tab="isoportal" data-stage-url="https://isomorphic.in/portal" data-stage-label="isomorphic.in/portal">IsoPortal</button>
+                            <button type="button" class="hero-stage-tab" role="tab" aria-selected="false" data-stage-tab="isochat" data-stage-url="platform.html" data-stage-label="Explore IsoChat">IsoChat</button>
+                            <button type="button" class="hero-stage-tab" role="tab" aria-selected="false" data-stage-tab="isokitchen" data-stage-url="https://oishiicloud.vercel.app" data-stage-label="oishiicloud.vercel.app">IsoKitchen</button>
+                            <button type="button" class="hero-stage-tab" role="tab" aria-selected="false" data-stage-tab="isopharmacy" data-stage-url="https://pharmacy.isomorphic.in/" data-stage-label="pharmacy.isomorphic.in">IsoPharmacy</button>
+                        </div>
+                        <a href="https://isomorphic.in/portal" class="hero-stage-link" id="heroStageLink" target="_blank" rel="noopener">
+                            <span id="heroStageLinkLabel">isomorphic.in/portal</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-stage-panels">
+                        <div class="hero-stage-panel is-active" role="tabpanel" data-stage-panel="isoportal">
+                            <img src="assets/portal-screenshot.png" alt="IsoPortal multi-tenant analytics dashboard showing live sessions, CSAT, latency, and query intents">
+                        </div>
+                        <div class="hero-stage-panel hero-stage-panel--split" role="tabpanel" data-stage-panel="isochat">
+                            <div class="split-shot">
+                                <img src="assets/app-isochat-citations.png" alt="IsoChat conversation thread with verified document citations">
+                            </div>
+                            <div class="split-shot">
+                                <img src="assets/chatbot-screenshot-rounded.png" alt="IsoChat embeddable web assistant widget">
+                            </div>
+                        </div>
+                        <div class="hero-stage-panel hero-stage-panel--phones" role="tabpanel" data-stage-panel="isokitchen">
+                            <img src="assets/cloudkitchen/web-menu.jpeg" alt="IsoKitchen customer ordering menu">
+                            <img src="assets/cloudkitchen/owner-orders.jpeg" alt="IsoKitchen owner order management screen">
+                            <img src="assets/cloudkitchen/owner-money.jpeg" alt="IsoKitchen owner cashbook finance tracker">
+                        </div>
+                        <div class="hero-stage-panel hero-stage-panel--pharmacy" role="tabpanel" data-stage-panel="isopharmacy">
+                            <div class="split-shot">
+                                <img src="assets/isopharmacy/adminportal.png" alt="IsoPharmacy multi-tenant admin console overview">
+                            </div>
+                            <div class="split-shot">
+                                <img src="assets/isopharmacy/ownerportal.png" alt="IsoPharmacy owner medicine inventory and stock portal">
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Running Clients Strip -->
-        <section class="clients-strip" aria-label="Clients using Isomorphic products">
-            <div class="clients-strip-label">Brands &amp; teams running on Isomorphic</div>
-            <div class="clients-marquee">
-                <div class="clients-track">
-                    <a href="https://oishiicloud.vercel.app" target="_blank" rel="noopener" class="client-pill">
-                        <span class="client-logo-frame"><img src="assets/clients/oishii-logo.jpg" alt="Oishii Cloud Box logo" class="client-logo-img"></span>
-                        <span>Oishii Cloud Box</span>
-                        <span class="client-pill-meta">IsoKitchen</span>
-                    </a>
-                    <span class="client-pill">
-                        <span class="client-logo-monogram" aria-hidden="true">O</span>
-                        <span>Onestop</span>
-                        <span class="client-pill-meta">IsoChat &amp; IsoPortal</span>
-                    </span>
-                    <a href="contact.html" class="client-pill">
-                        <span class="client-logo-monogram" style="background: var(--gold); color: var(--ink);" aria-hidden="true">+</span>
-                        <span>Partner with us</span>
-                        <span class="client-pill-meta">Launch your brand</span>
-                    </a>
-                    <!-- Duplicate set for seamless loop -->
-                    <a href="https://oishiicloud.vercel.app" target="_blank" rel="noopener" class="client-pill" aria-hidden="true" tabindex="-1">
-                        <span class="client-logo-frame"><img src="assets/clients/oishii-logo.jpg" alt="" class="client-logo-img"></span>
-                        <span>Oishii Cloud Box</span>
-                        <span class="client-pill-meta">IsoKitchen</span>
-                    </a>
-                    <span class="client-pill" aria-hidden="true">
-                        <span class="client-logo-monogram">O</span>
-                        <span>Onestop</span>
-                        <span class="client-pill-meta">IsoChat &amp; IsoPortal</span>
-                    </span>
-                    <a href="contact.html" class="client-pill" aria-hidden="true" tabindex="-1">
-                        <span class="client-logo-monogram" style="background: var(--gold); color: var(--ink);">+</span>
-                        <span>Partner with us</span>
-                        <span class="client-pill-meta">Launch your brand</span>
-                    </a>
-                    <!-- Third set to ensure wide desktop coverage -->
-                    <a href="https://oishiicloud.vercel.app" target="_blank" rel="noopener" class="client-pill" aria-hidden="true" tabindex="-1">
-                        <span class="client-logo-frame"><img src="assets/clients/oishii-logo.jpg" alt="" class="client-logo-img"></span>
-                        <span>Oishii Cloud Box</span>
-                        <span class="client-pill-meta">IsoKitchen</span>
-                    </a>
-                    <span class="client-pill" aria-hidden="true">
-                        <span class="client-logo-monogram">O</span>
-                        <span>Onestop</span>
-                        <span class="client-pill-meta">IsoChat &amp; IsoPortal</span>
-                    </span>
-                    <a href="contact.html" class="client-pill" aria-hidden="true" tabindex="-1">
-                        <span class="client-logo-monogram" style="background: var(--gold); color: var(--ink);">+</span>
-                        <span>Partner with us</span>
-                        <span class="client-pill-meta">Launch your brand</span>
-                    </a>
-                    <!-- Fourth set for exact -50% seamless loop -->
-                    <a href="https://oishiicloud.vercel.app" target="_blank" rel="noopener" class="client-pill" aria-hidden="true" tabindex="-1">
-                        <span class="client-logo-frame"><img src="assets/clients/oishii-logo.jpg" alt="" class="client-logo-img"></span>
-                        <span>Oishii Cloud Box</span>
-                        <span class="client-pill-meta">IsoKitchen</span>
-                    </a>
-                    <span class="client-pill" aria-hidden="true">
-                        <span class="client-logo-monogram">O</span>
-                        <span>Onestop</span>
-                        <span class="client-pill-meta">IsoChat &amp; IsoPortal</span>
-                    </span>
-                    <a href="contact.html" class="client-pill" aria-hidden="true" tabindex="-1">
-                        <span class="client-logo-monogram" style="background: var(--gold); color: var(--ink);">+</span>
-                        <span>Partner with us</span>
-                        <span class="client-pill-meta">Launch your brand</span>
-                    </a>
+        <!-- LIVE DEPLOYMENTS BAR -->
+        <section class="deployments-bar" aria-label="Live deployments">
+            <div class="container">
+                <div class="deployments-inner">
+                    <span class="deployments-label">Running in production</span>
+                    <div class="deployments-list">
+                        <a href="https://oishiicloud.vercel.app" target="_blank" rel="noopener" class="deployment-item">
+                            <img src="assets/clients/oishii-logo.jpg" alt="Oishii Cloud Box" class="deployment-logo">
+                            <span>Oishii Cloud Box</span>
+                            <span class="deployment-meta">IsoKitchen</span>
+                        </a>
+                        <span class="deployment-item">
+                            <span class="deployment-monogram" aria-hidden="true">O</span>
+                            <span>Onestop</span>
+                            <span class="deployment-meta">IsoChat &amp; IsoPortal</span>
+                        </span>
+                        <a href="https://pharmacy.isomorphic.in/" target="_blank" rel="noopener" class="deployment-item">
+                            <img src="assets/isopharmacy/isopharmacy-icon.jpg" alt="IsoPharmacy" class="deployment-logo">
+                            <span>IsoPharmacy</span>
+                            <span class="deployment-meta">Pharmacy SaaS</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Clean 3-Product Grid -->
-        <section class="section section-soft" id="products">
+        <!-- PRODUCT SHOWCASE -->
+        <section class="section section-white" id="products">
             <div class="container">
-                <div class="reveal" style="text-align: center;">
-                    <h2 class="section-heading section-heading--center">Our products</h2>
-                    <p class="section-lead section-lead--center">
-                        Three real products running in production. Click any card to inspect every screen and feature.
+                <div class="section-header reveal">
+                    <h2 class="section-heading">Products designed to solve real problems.</h2>
+                    <p class="section-lead">
+                        From business operations to intelligent customer experiences, we build software that delivers practical value.
                     </p>
                 </div>
 
-                <div class="products-grid-clean">
-                    <!-- IsoKitchen -->
-                    <article class="pcard reveal">
-                        <div class="pcard-media pcard-media--phones">
-                            <img src="assets/cloudkitchen/web-menu.jpeg" alt="IsoKitchen ordering website" class="pcard-phone">
-                            <img src="assets/cloudkitchen/owner-money.jpeg" alt="IsoKitchen owner finance app" class="pcard-phone">
-                        </div>
-                        <div class="pcard-body">
-                            <div class="pcard-title-row">
-                                <h3>IsoKitchen</h3>
-                                <span class="pcard-tag">Live</span>
+                <div class="product-showcase-list">
+                    <!-- 1. IsoKitchen -->
+                    <article class="product-feature reveal" id="isokitchen">
+                        <div class="product-feature-content">
+                            <div class="product-category">Restaurant &amp; Cloud Kitchen Management</div>
+                            <div class="product-title-line">
+                                <h3 class="product-feature-title">IsoKitchen</h3>
+                                <span class="product-badge">Live</span>
                             </div>
-                            <p>Cloud kitchen ordering website with Google login and map delivery, plus an owner app for orders, stock, cashbook finances, and hours.</p>
-                            <div class="pcard-actions">
-                                <a href="cloud-kitchen.html" class="btn btn-primary btn-sm">View screens</a>
-                                <a href="https://oishiicloud.vercel.app" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Live demo</a>
+                            <p class="product-feature-desc">
+                                A complete digital platform for cloud kitchens, combining online ordering with an intuitive owner management experience.
+                            </p>
+                            <ul class="product-capabilities">
+                                <li>Online ordering</li>
+                                <li>Order management</li>
+                                <li>Inventory management</li>
+                                <li>Business operations</li>
+                            </ul>
+                            <div class="product-feature-actions">
+                                <a href="cloud-kitchen.html" class="btn btn-primary btn-sm">Explore IsoKitchen</a>
+                                <a href="https://oishiicloud.vercel.app" target="_blank" rel="noopener" class="text-link">
+                                    View live deployment
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="product-feature-visual">
+                            <div class="visual-frame">
+                                <div class="visual-frame-bar">
+                                    <span class="visual-frame-url">oishiicloud.vercel.app</span>
+                                    <span class="visual-frame-note">Customer web &amp; owner app</span>
+                                </div>
+                                <div class="visual-kitchen-grid">
+                                    <img src="assets/cloudkitchen/web-menu.jpeg" alt="IsoKitchen customer online ordering menu" loading="lazy">
+                                    <img src="assets/cloudkitchen/owner-orders.jpeg" alt="IsoKitchen owner order queue" loading="lazy">
+                                    <img src="assets/cloudkitchen/owner-money.jpeg" alt="IsoKitchen owner cashbook and daily profit tracking" loading="lazy">
+                                </div>
                             </div>
                         </div>
                     </article>
 
-                    <!-- IsoChat -->
-                    <article class="pcard reveal">
-                        <div class="pcard-media">
-                            <img src="assets/chatbot-screenshot-rounded.png" alt="IsoChat AI assistant widget" class="pcard-screen--chat">
-                        </div>
-                        <div class="pcard-body">
-                            <div class="pcard-title-row">
-                                <h3>IsoChat</h3>
-                                <span class="pcard-tag">AI</span>
+                    <!-- 2. IsoChat -->
+                    <article class="product-feature product-feature--reverse reveal" id="isochat">
+                        <div class="product-feature-content">
+                            <div class="product-category">AI Customer Experience</div>
+                            <div class="product-title-line">
+                                <h3 class="product-feature-title">IsoChat</h3>
                             </div>
-                            <p>Embeddable chatbot and voice assistant grounded in your own documents, returning cited answers with seamless human agent handoff.</p>
-                            <div class="pcard-actions">
+                            <p class="product-feature-desc">
+                                An intelligent AI assistant that answers questions using your business knowledge, with reliable citations and human support when needed.
+                            </p>
+                            <ul class="product-capabilities">
+                                <li>AI-powered conversations</li>
+                                <li>Document-based knowledge</li>
+                                <li>Voice assistant</li>
+                                <li>Human agent handoff</li>
+                            </ul>
+                            <div class="product-feature-actions">
                                 <a href="platform.html" class="btn btn-primary btn-sm">Explore IsoChat</a>
+                                <a href="contact.html" class="text-link">
+                                    Request a prototype
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="product-feature-visual">
+                            <div class="visual-frame">
+                                <div class="visual-frame-bar">
+                                    <span class="visual-frame-url">IsoChat</span>
+                                    <span class="visual-frame-note">Citations &amp; web widget</span>
+                                </div>
+                                <div class="visual-chat-stack">
+                                    <div class="visual-chat-main">
+                                        <img src="assets/app-isochat-citations.png" alt="IsoChat showing grounded document citations in a conversation thread" loading="lazy">
+                                    </div>
+                                    <div class="visual-chat-side">
+                                        <img src="assets/chatbot-screenshot-rounded.png" alt="IsoChat embeddable assistant widget" loading="lazy">
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </article>
 
-                    <!-- IsoPortal -->
-                    <article class="pcard reveal">
-                        <div class="pcard-media">
-                            <img src="assets/portal-screenshot.png" alt="IsoPortal analytics dashboard" class="pcard-screen">
-                        </div>
-                        <div class="pcard-body">
-                            <div class="pcard-title-row">
-                                <h3>IsoPortal</h3>
-                                <span class="pcard-tag">Admin</span>
+                    <!-- 3. IsoPortal (Full-width Flagship Layout) -->
+                    <article class="product-feature product-feature--flagship reveal" id="isoportal">
+                        <div class="product-flagship-head">
+                            <div>
+                                <div class="product-category">Enterprise Management Platform</div>
+                                <h3 class="product-feature-title">IsoPortal</h3>
+                                <p class="product-feature-desc">
+                                    A centralized platform for managing tenants, knowledge ingestion, conversations, access control and analytics.
+                                </p>
+                                <div class="product-feature-actions">
+                                    <a href="portals.html" class="btn btn-primary btn-sm">Explore IsoPortal</a>
+                                    <a href="https://isomorphic.in/portal" class="text-link">
+                                        Open client portal
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                                    </a>
+                                </div>
                             </div>
-                            <p>Multi-tenant admin console for document ingestion, conversation history, roles, escalations, and real-time bot analytics.</p>
-                            <div class="pcard-actions">
-                                <a href="portals.html" class="btn btn-primary btn-sm">Explore IsoPortal</a>
+                            <div class="product-flagship-side">
+                                <ul class="product-capabilities product-capabilities--inline">
+                                    <li>Multi-tenant management</li>
+                                    <li>Document ingestion</li>
+                                    <li>User permissions</li>
+                                    <li>Analytics and reporting</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="visual-frame">
+                            <div class="visual-frame-bar">
+                                <span class="visual-frame-url">isomorphic.in/portal</span>
+                                <span class="visual-frame-note">Bot Analytics Dashboard</span>
+                            </div>
+                            <img src="assets/portal-screenshot.png" alt="IsoPortal Bot Analytics dashboard showing live metrics, session volume, and query intents" loading="lazy">
+                        </div>
+                    </article>
+
+                    <!-- 4. IsoPharmacy -->
+                    <article class="product-feature product-feature--flagship reveal" id="isopharmacy">
+                        <div class="product-flagship-head">
+                            <div>
+                                <div class="product-category">Pharmacy SaaS Platform</div>
+                                <div class="product-title-line">
+                                    <h3 class="product-feature-title">IsoPharmacy</h3>
+                                    <span class="product-badge product-badge--new">New</span>
+                                </div>
+                                <p class="product-feature-desc">
+                                    A complete digital presence and inventory publishing platform for retail and hospital pharmacies.
+                                </p>
+                                <div class="product-feature-actions">
+                                    <a href="https://pharmacy.isomorphic.in/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Visit IsoPharmacy</a>
+                                    <a href="https://pharmacy.isomorphic.in/sites/sharma-medical-agra" target="_blank" rel="noopener" class="text-link">
+                                        Retail demo
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                                    </a>
+                                    <a href="https://pharmacy.isomorphic.in/sites/city-hospital-pharmacy" target="_blank" rel="noopener" class="text-link">
+                                        Hospital demo
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="product-flagship-side">
+                                <ul class="product-capabilities product-capabilities--inline">
+                                    <li>Pharmacy website generation</li>
+                                    <li>Medicine catalogue management</li>
+                                    <li>Internal &amp; public stock management</li>
+                                    <li>Pharmacy-specific templates</li>
+                                    <li>QR code &amp; printable posters</li>
+                                    <li>Retail &amp; hospital workflows</li>
+                                    <li>English &amp; Hindi support</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="visual-frame">
+                            <div class="visual-frame-bar">
+                                <span class="visual-frame-url">pharmacy.isomorphic.in</span>
+                                <span class="visual-frame-note">Click any screen to enlarge</span>
+                            </div>
+                            <div class="visual-pharmacy-gallery">
+                                <div class="pharmacy-shot" data-lightbox-src="assets/isopharmacy/adminportal.png" data-lightbox-caption="IsoPharmacy Admin Console: multi-tenant overview, mapped domains, pending reviews, and published snapshots">
+                                    <img src="assets/isopharmacy/adminportal.png" alt="IsoPharmacy Admin Console overview showing total pharmacies, mapped domains, pending reviews, and published snapshots" loading="lazy">
+                                    <div class="pharmacy-shot-cap">Admin Console Overview <span>Multi-tenant</span></div>
+                                </div>
+                                <div class="pharmacy-shot" data-lightbox-src="assets/isopharmacy/ownerportal.png" data-lightbox-caption="IsoPharmacy Owner Portal: medicine catalogue, stock management, Excel import/export, and QR codes">
+                                    <img src="assets/isopharmacy/ownerportal.png" alt="IsoPharmacy Owner Portal product list and stock management interface" loading="lazy">
+                                    <div class="pharmacy-shot-cap">Medicine Inventory &amp; Stock <span>Owner Portal</span></div>
+                                </div>
+                                <div class="pharmacy-shot" data-lightbox-src="assets/isopharmacy/onboardpharmacy.png" data-lightbox-caption="IsoPharmacy Onboarding: create a pharmacy website with template, language, domain, and licence details">
+                                    <img src="assets/isopharmacy/onboardpharmacy.png" alt="IsoPharmacy onboarding form with retail/hospital selection, language, template, and licence fields" loading="lazy">
+                                    <div class="pharmacy-shot-cap">Pharmacy Onboarding &amp; Templates <span>EN / HI</span></div>
+                                </div>
+                                <div class="pharmacy-shot" data-lightbox-src="assets/isopharmacy/homepage.png" data-lightbox-caption="IsoPharmacy public platform website: retail and hospital pharmacy SaaS">
+                                    <img src="assets/isopharmacy/homepage.png" alt="IsoPharmacy public website homepage" loading="lazy">
+                                    <div class="pharmacy-shot-cap">Public Website <span>pharmacy.isomorphic.in</span></div>
+                                </div>
                             </div>
                         </div>
                     </article>
@@ -240,57 +384,152 @@
             </div>
         </section>
 
-        <!-- Clean Services Ledger -->
-        <section class="section section-white" id="services">
+        <!-- SERVICES SECTION (Editorial List) -->
+        <section class="section section-soft" id="services">
             <div class="container">
-                <div class="split-ledger">
-                    <div class="split-sticky reveal">
-                        <h2 class="section-heading">Services for every product</h2>
+                <div class="services-layout">
+                    <div class="services-intro reveal">
+                        <h2 class="section-heading">From idea to production.</h2>
                         <p class="section-lead">
-                            Prefer a team to run it with you? We offer live operations, human agent coverage, setup, and ongoing monitoring across our entire suite.
+                            Alongside our own products, we partner with businesses to design, engineer, and operate custom software tailored to their workflows.
                         </p>
                         <div style="margin-top: 24px;">
-                            <a href="services.html" class="btn btn-outline btn-sm">All product services</a>
+                            <a href="services.html" class="btn btn-outline btn-sm">Explore managed services</a>
                         </div>
                     </div>
 
-                    <div class="ledger-list reveal">
-                        <div class="ledger-row">
+                    <div class="services-list reveal">
+                        <div class="service-row">
+                            <span class="service-num">01</span>
                             <div>
-                                <h3>IsoChat Operations</h3>
-                                <p>24/7 live monitoring, human agent escalation desk, weekly prompt tuning, and citation quality checks.</p>
+                                <h3>Custom Software Development</h3>
+                                <p>Internal tools, operational systems, and tailored business software built around the way your team actually works.</p>
                             </div>
-                            <span class="ledger-meta">Human agents</span>
                         </div>
-                        <div class="ledger-row">
+                        <div class="service-row">
+                            <span class="service-num">02</span>
                             <div>
-                                <h3>IsoPortal Management</h3>
-                                <p>Workspace onboarding, RBAC setup, document ingestion pipelines, ticket triage, and monthly SLA reports.</p>
+                                <h3>Web Application Development</h3>
+                                <p>Fast, responsive web applications with clean interfaces, reliable data flows, and clear user permissions.</p>
                             </div>
-                            <span class="ledger-meta">Managed ops</span>
                         </div>
-                        <div class="ledger-row">
+                        <div class="service-row">
+                            <span class="service-num">03</span>
                             <div>
-                                <h3>IsoKitchen Support</h3>
-                                <p>Branded storefront setup, menu and inventory updates, peak-hour order-flow help, and owner onboarding.</p>
+                                <h3>SaaS Product Development</h3>
+                                <p>Multi-tenant platforms covering onboarding, tenant isolation, administration consoles, and long-term maintainability.</p>
                             </div>
-                            <span class="ledger-meta">Launch &amp; live</span>
+                        </div>
+                        <div class="service-row">
+                            <span class="service-num">04</span>
+                            <div>
+                                <h3>AI Integration &amp; Automation</h3>
+                                <p>Document-grounded assistants, citation-backed search, voice interfaces, and human-in-the-loop escalation workflows.</p>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <span class="service-num">05</span>
+                            <div>
+                                <h3>Website Design &amp; Development</h3>
+                                <p>Clear, accessible company websites and branded storefronts engineered for speed and legibility across devices.</p>
+                            </div>
+                        </div>
+                        <div class="service-row">
+                            <span class="service-num">06</span>
+                            <div>
+                                <h3>API Development &amp; Integrations</h3>
+                                <p>Connecting software products with existing data sources, external services, authentication providers, and workflows.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Minimal Charcoal + Gold CTA -->
-        <section class="section-white" style="padding-bottom: 80px;">
+        <!-- HOW WE WORK -->
+        <section class="section section-white" id="process">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-heading">How we work.</h2>
+                    <p class="section-lead">
+                        A straightforward approach focused on clarity, working software, and dependable delivery.
+                    </p>
+                </div>
+
+                <div class="process-grid reveal">
+                    <div class="process-step">
+                        <span class="process-num">01</span>
+                        <h3>Understand</h3>
+                        <p>Understand the business, requirements and actual problem before writing code.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-num">02</span>
+                        <h3>Design</h3>
+                        <p>Create a clear product experience and practical technical direction.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-num">03</span>
+                        <h3>Build</h3>
+                        <p>Develop, test and refine the software in close collaboration with your team.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-num">04</span>
+                        <h3>Launch &amp; Evolve</h3>
+                        <p>Deploy, monitor and continuously improve the product as needs change.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT ISOMORPHIC -->
+        <section class="section section-soft" id="about">
+            <div class="container">
+                <div class="about-split">
+                    <div class="reveal">
+                        <h2 class="section-heading section-heading--wide">Built around real problems. Designed for real people.</h2>
+                    </div>
+                    <div class="about-body reveal">
+                        <p>
+                            Isomorphic is a software product and technology company focused on building practical, dependable software used by real businesses every day.
+                        </p>
+                        <p>
+                            Whether we are operating our own products (IsoKitchen, IsoChat, IsoPortal, and IsoPharmacy) or delivering custom software for a partner, we value clear interfaces, honest engineering, and ongoing operational support.
+                        </p>
+                        <div class="about-principles">
+                            <div class="about-principle">
+                                <strong>Product mindset</strong>
+                                <span>Built to be operated, not just handed off</span>
+                            </div>
+                            <div class="about-principle">
+                                <strong>Practical design</strong>
+                                <span>Clarity and usability over visual noise</span>
+                            </div>
+                            <div class="about-principle">
+                                <strong>Direct collaboration</strong>
+                                <span>Work directly with the people building it</span>
+                            </div>
+                        </div>
+                        <div style="margin-top: 8px;">
+                            <a href="about.html" class="text-link">
+                                Meet the leadership team
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="section section-white">
             <div class="container">
                 <div class="closing-cta reveal">
                     <div>
-                        <h2 class="section-heading">Ready to see a product in action?</h2>
-                        <p class="section-lead">Tell us what you are running and we will reply within one business day.</p>
+                        <h2 class="section-heading">Have an idea worth building?</h2>
+                        <p class="section-lead">Let's turn your business requirements into a well-designed digital product.</p>
                     </div>
-                    <div style="display: flex; gap: 12px; flex-wrap: wrap; position: relative; z-index: 1;">
-                        <a href="contact.html" class="btn btn-gold btn-lg">Contact us</a>
+                    <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                        <a href="contact.html" class="btn btn-gold btn-lg">Start a Conversation</a>
                         <a href="mailto:help@isomorphic.in" class="btn btn-outline-light btn-lg">help@isomorphic.in</a>
                     </div>
                 </div>
@@ -302,11 +541,11 @@
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <a href="index.html">
+                    <a href="index.html" aria-label="Isomorphic Home">
                         <img src="assets/isomorphic-logo.png" alt="Isomorphic" style="height: 24px; width: auto;">
                     </a>
                     <p class="footer-tagline">
-                        Production software products and managed live operations.
+                        Software products and engineering built for real business operations.
                     </p>
                 </div>
 
@@ -316,22 +555,24 @@
                         <a href="cloud-kitchen.html" class="footer-link">IsoKitchen</a>
                         <a href="platform.html" class="footer-link">IsoChat</a>
                         <a href="portals.html" class="footer-link">IsoPortal</a>
+                        <a href="https://pharmacy.isomorphic.in/" target="_blank" rel="noopener" class="footer-link">IsoPharmacy</a>
                     </div>
                     <div class="footer-col">
                         <span class="footer-col-title">Services</span>
                         <a href="services.html#isochat-services" class="footer-link">IsoChat Operations</a>
                         <a href="services.html#isoportal-services" class="footer-link">IsoPortal Management</a>
                         <a href="services.html#isokitchen-services" class="footer-link">IsoKitchen Support</a>
+                        <a href="services.html" class="footer-link">All Services</a>
                     </div>
                     <div class="footer-col">
                         <span class="footer-col-title">Company</span>
-                        <a href="about.html" class="footer-link">About &amp; Founders</a>
+                        <a href="about.html" class="footer-link">About</a>
                         <a href="security.html" class="footer-link">Security</a>
                         <a href="contact.html" class="footer-link">Contact</a>
                     </div>
                     <div class="footer-col">
                         <span class="footer-col-title">Legal</span>
-                        <a href="privacy.html" class="footer-link">Privacy &amp; Cookies</a>
+                        <a href="privacy.html" class="footer-link">Privacy Policy</a>
                         <a href="sitemap.xml" class="footer-link">Sitemap</a>
                         <button type="button" class="footer-link" id="openCookiePrefs" style="background:none;border:none;text-align:left;cursor:pointer;padding:0;font:inherit;color:var(--ink-muted);">Cookie settings</button>
                     </div>
@@ -339,16 +580,16 @@
             </div>
 
             <div class="footer-bottom">
-                <div>&copy; 2026 Isomorphic (isomorphic.in). All rights reserved.</div>
+                <div>&copy; 2027 Isomorphic (isomorphic.in). All rights reserved.</div>
                 <div class="footer-socials">
                     <a href="https://www.linkedin.com/company/isomorphic-in" target="_blank" rel="noopener" aria-label="LinkedIn">
-                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
                     </a>
                     <a href="https://x.com/isomorphic_in?s=11" target="_blank" rel="noopener" aria-label="X">
-                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
                     </a>
                     <a href="https://www.instagram.com/isomorphic.in" target="_blank" rel="noopener" aria-label="Instagram">
-                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
                     </a>
                 </div>
             </div>
@@ -358,12 +599,22 @@
     <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie preferences">
         <div class="cookie-banner-title">Cookie preferences</div>
         <p class="cookie-banner-text">
-            We use essential cookies to keep this site working smoothly and optional analytics cookies to improve our products. Read our <a href="privacy.html">Privacy &amp; Cookie Policy</a>.
+            We use essential cookies to keep this site working smoothly and optional analytics cookies to improve our products. Read our <a href="privacy.html">Privacy Policy</a>.
         </p>
         <div class="cookie-banner-actions">
             <button type="button" class="btn btn-primary btn-sm" id="cookieAcceptAll">Accept all</button>
             <button type="button" class="btn btn-outline btn-sm" id="cookieEssentialOnly">Essential only</button>
         </div>
+    </div>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous screenshot">&#8249;</button>
+        <div class="lightbox-inner">
+            <img src="" alt="" class="lightbox-img" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next screenshot">&#8250;</button>
     </div>
 
     <script src="script.js"></script>
